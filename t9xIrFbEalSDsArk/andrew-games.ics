@@ -8,22 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🏀 Andrew's Basketball Game vs Snyder · Blue Valley Academy Gym
-DTSTART:20261121T180000Z
-DTEND:20261121T191500Z
-DTSTAMP:20261107T162611Z
-UID:andrew-basketball:9030749-376127019@kids-calendar-sync
-SEQUENCE:0
-CATEGORIES:Andrew,Basketball,game
-DESCRIPTION:Starts 12:00 PM\nWhere: Blue Valley Academy Gym\nMap: https://
- maps.apple.com/?q=7500%20W%20149th%20Terr%2C%20Overland%20Park%2C%20KS%206
- 6223\nCalendar: Andrew's Basketball\n\n— Original notes (teamsnap) —\n
- Location: Blue Valley Academy Gym\n  \n Uniform: Black (Arrival Time: 12:0
- 0 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261107T162611Z
-LOCATION:7500 W 149th Terr\, Overland Park\, KS 66223
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏀 Andrew's Basketball Game vs Grothe · Blue Valley Academy Gym
 DTSTART:20261205T191000Z
 DTEND:20261205T202500Z
@@ -156,6 +140,22 @@ DESCRIPTION:Arrive 5:30 PM · Starts 6:00 PM\nWhere: New Century FieldHous
  dHouse Turf Field
 LAST-MODIFIED:20261104T175902Z
 LOCATION:551 New Century Pkwy\, New Century\, KS 66031
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Andrew's Basketball Game vs Snyder · Blue Valley Academy Gym
+DTSTART:20261121T180000Z
+DTEND:20261121T191500Z
+DTSTAMP:20261107T162611Z
+UID:andrew-basketball:9030749-376127019@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Andrew,Basketball,game
+DESCRIPTION:Starts 12:00 PM\nWhere: Blue Valley Academy Gym\nMap: https://
+ maps.apple.com/?q=7500%20W%20149th%20Terr%2C%20Overland%20Park%2C%20KS%206
+ 6223\nCalendar: Andrew's Basketball\n\n— Original notes (teamsnap) —\n
+ Location: Blue Valley Academy Gym\n  \n Uniform: Black (Arrival Time: 12:0
+ 0 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261107T162611Z
+LOCATION:7500 W 149th Terr\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Andrew's Basketball Game · Pleasant Ridge MS
