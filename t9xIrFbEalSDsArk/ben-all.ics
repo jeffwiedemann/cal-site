@@ -68,17 +68,17 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Ben's Basketball Game vs Whitworth · Stilwell Elem
 DTSTART:20261205T231500Z
-DTEND:20261206T003000Z
-DTSTAMP:20261107T162611Z
+DTEND:20261206T001500Z
+DTSTAMP:20261129T184214Z
 UID:ben-basketball:9075677-376129254@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Basketball,game
 DESCRIPTION:Starts 5:15 PM\nWhere: Stilwell Elem (Stilwell Elementary Scho
  ol)\nMap: https://maps.apple.com/?q=6410%20W%20199th%20St%2C%20Stilwell%2C
  %20KS%2066085\nCalendar: Ben's Basketball\n\n— Original notes (teamsnap)
   —\nLocation: Stilwell Elementary School\n  \n Uniform: Black (Arrival T
  ime:  5:15 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261107T162611Z
+LAST-MODIFIED:20261129T184214Z
 LOCATION:6410 W 199th St\, Stilwell\, KS 66085
 END:VEVENT
 BEGIN:VEVENT
@@ -115,17 +115,17 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Ben's Basketball Game vs Byrd · Stilwell Elem
 DTSTART:20261212T164500Z
-DTEND:20261212T181500Z
-DTSTAMP:20261107T162611Z
+DTEND:20261212T180000Z
+DTSTAMP:20261129T184214Z
 UID:ben-basketball:9075677-376129281@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Basketball,game
 DESCRIPTION:Arrive 10:45 AM · Starts 11:00 AM\nWhere: Stilwell Elem (Stil
  well Elementary School)\nMap: https://maps.apple.com/?q=6410%20W%20199th%2
  0St%2C%20Stilwell%2C%20KS%2066085\nCalendar: Ben's Basketball\n\n— Origi
  nal notes (teamsnap) —\nLocation: Stilwell Elementary School\n  \n Unifo
  rm: Black (Arrival Time: 10:45 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261107T162611Z
+LAST-MODIFIED:20261129T184214Z
 LOCATION:6410 W 199th St\, Stilwell\, KS 66085
 END:VEVENT
 BEGIN:VEVENT
