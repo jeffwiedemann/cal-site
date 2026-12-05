@@ -58,51 +58,57 @@ LAST-MODIFIED:20261129T184214Z
 LOCATION:10101 W 141st St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Andrew's Soccer Game vs KC SURF PRE ECNL U12B BLUE
+SUMMARY:⚽ Andrew's Soccer Game vs KC SURF PRE ECNL U12B BLUE · Bluhawk 
+ Field 2
 DTSTART:20261212T213000Z
 DTEND:20261212T230000Z
-DTSTAMP:20261104T175902Z
+DTSTAMP:20261205T162351Z
 UID:andrew-soccer:Game_5422714@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Andrew,Soccer,game
-DESCRIPTION:Arrive 3:30 PM · Starts 4:00 PM\nMap: https://maps.apple.com/
- ?q=16201%20Shawnee%20Dr%2C%20Overland%20Park%2C%20KS%2066223\nCalendar: An
- drew's Soccer\n\n— Original notes (playmetrics) —\nKC SURF PRE ECNL U1
- 2B BLUE at KC SURF PRE ECNL U11B (Indoor)\nArrive by 3:30 PM\nUniform: Whi
- te/Blue/White\nAdventHealth Sports Park at Bluhawk Indoor Turf 2 Field 2
-LAST-MODIFIED:20261104T175902Z
+DESCRIPTION:Arrive 3:30 PM · Starts 4:00 PM\nWhere: Bluhawk Field 2 (Adve
+ ntHealth Sports Park at Bluhawk)\nMap: https://maps.apple.com/?q=16201%20S
+ hawnee%20Dr%2C%20Overland%20Park%2C%20KS%2066223\nCalendar: Andrew's Socce
+ r\n\n— Original notes (playmetrics) —\nKC SURF PRE ECNL U12B BLUE at K
+ C SURF PRE ECNL U11B (Indoor)\nArrive by 3:30 PM\nUniform: White/Blue/Whit
+ e\nAdventHealth Sports Park at Bluhawk Indoor Turf 2 Field 2
+LAST-MODIFIED:20261205T162351Z
 LOCATION:16201 Shawnee Dr\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Andrew's Soccer Game vs KC Athletics Monaco U11B
+SUMMARY:⚽ Andrew's Soccer Game vs KC Athletics Monaco U11B · Bluhawk Fi
+ eld 1
 DTSTART:20270115T233000Z
 DTEND:20270116T010000Z
-DTSTAMP:20261104T175902Z
+DTSTAMP:20261205T162351Z
 UID:andrew-soccer:Game_5422720@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Andrew,Soccer,game
-DESCRIPTION:Arrive 5:30 PM · Starts 6:00 PM\nMap: https://maps.apple.com/
- ?q=16201%20Shawnee%20Dr%2C%20Overland%20Park%2C%20KS%2066223\nCalendar: An
- drew's Soccer\n\n— Original notes (playmetrics) —\nKC Athletics Monaco
-  U11B at KC SURF PRE ECNL U11B (Indoor)\nArrive by 5:30 PM\nUniform: White
- /Blue/White\nAdventHealth Sports Park at Bluhawk Indoor Turf 1 Field 1
-LAST-MODIFIED:20261104T175902Z
+DESCRIPTION:Arrive 5:30 PM · Starts 6:00 PM\nWhere: Bluhawk Field 1 (Adve
+ ntHealth Sports Park at Bluhawk)\nMap: https://maps.apple.com/?q=16201%20S
+ hawnee%20Dr%2C%20Overland%20Park%2C%20KS%2066223\nCalendar: Andrew's Socce
+ r\n\n— Original notes (playmetrics) —\nKC Athletics Monaco U11B at KC 
+ SURF PRE ECNL U11B (Indoor)\nArrive by 5:30 PM\nUniform: White/Blue/White
+ \nAdventHealth Sports Park at Bluhawk Indoor Turf 1 Field 1
+LAST-MODIFIED:20261205T162351Z
 LOCATION:16201 Shawnee Dr\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Andrew's Soccer Game vs KC SURF PRE ECNL U12B BLUE
+SUMMARY:⚽ Andrew's Soccer Game vs KC SURF PRE ECNL U12B BLUE · Bluhawk 
+ Field 1
 DTSTART:20270130T023000Z
 DTEND:20270130T040000Z
-DTSTAMP:20261104T175902Z
+DTSTAMP:20261205T162351Z
 UID:andrew-soccer:Game_5422724@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Andrew,Soccer,game
-DESCRIPTION:Arrive 8:30 PM · Starts 9:00 PM\nMap: https://maps.apple.com/
- ?q=16201%20Shawnee%20Dr%2C%20Overland%20Park%2C%20KS%2066223\nCalendar: An
- drew's Soccer\n\n— Original notes (playmetrics) —\nKC SURF PRE ECNL U1
- 2B BLUE at KC SURF PRE ECNL U11B (Indoor)\nArrive by 8:30 PM\nUniform: Whi
- te/Blue/White\nAdventHealth Sports Park at Bluhawk Indoor Turf 1 Field 1
-LAST-MODIFIED:20261104T175902Z
+DESCRIPTION:Arrive 8:30 PM · Starts 9:00 PM\nWhere: Bluhawk Field 1 (Adve
+ ntHealth Sports Park at Bluhawk)\nMap: https://maps.apple.com/?q=16201%20S
+ hawnee%20Dr%2C%20Overland%20Park%2C%20KS%2066223\nCalendar: Andrew's Socce
+ r\n\n— Original notes (playmetrics) —\nKC SURF PRE ECNL U12B BLUE at K
+ C SURF PRE ECNL U11B (Indoor)\nArrive by 8:30 PM\nUniform: White/Blue/Whit
+ e\nAdventHealth Sports Park at Bluhawk Indoor Turf 1 Field 1
+LAST-MODIFIED:20261205T162351Z
 LOCATION:16201 Shawnee Dr\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
@@ -158,19 +164,19 @@ LAST-MODIFIED:20261107T162611Z
 LOCATION:7500 W 149th Terr\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Andrew's Basketball Game · Pleasant Ridge MS
+SUMMARY:🏀 Andrew's Basketball Game: Scrimmage · Pleasant Ridge MS
 DTSTART:20261117T014500Z
 DTEND:20261117T030000Z
-DTSTAMP:20261028T163758Z
+DTSTAMP:20261205T162351Z
 UID:andrew-basketball:9030749-375670693@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Andrew,Basketball,game
 DESCRIPTION:Starts 7:45 PM\nWhere: Pleasant Ridge MS (Pleasant Ridge Middl
  e School)\nMap: https://maps.apple.com/?q=9000%20W%20165th%20St%2C%20Overl
  and%20Park%2C%20KS%2066085\nCalendar: Andrew's Basketball\n\n— Original 
  notes (teamsnap) —\nLocation: Pleasant Ridge Middle School\n   (Arrival 
  Time:  7:45 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261028T163758Z
+LAST-MODIFIED:20261205T162351Z
 LOCATION:9000 W 165th St\, Overland Park\, KS 66085
 END:VEVENT
 BEGIN:VEVENT
@@ -227,19 +233,21 @@ LAST-MODIFIED:20261102T202206Z
 LOCATION:1401 NW River Rd\, Lee's Summit\, MO 64081
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Andrew's Soccer Game vs KC Athletics Monaco U11B (Indoor)
+SUMMARY:⚽ Andrew's Soccer Game vs KC Athletics Monaco U11B (Indoor) · B
+ luhawk Field 1
 DTSTART:20261108T173000Z
 DTEND:20261108T190000Z
-DTSTAMP:20261104T175902Z
+DTSTAMP:20261205T162351Z
 UID:andrew-soccer:Game_5422687@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Andrew,Soccer,game
-DESCRIPTION:Arrive 11:30 AM · Starts 12:00 PM\nMap: https://maps.apple.co
- m/?q=16201%20Shawnee%20Dr%2C%20Overland%20Park%2C%20KS%2066223\nCalendar: 
- Andrew's Soccer\n\n— Original notes (playmetrics) —\nKC SURF PRE ECNL 
- U11B at KC Athletics Monaco U11B (Indoor)\nArrive by 11:30 AM\nUniform: Bl
- ack/Black/Black\nAdventHealth Sports Park at Bluhawk Indoor Turf 1 Field 1
-LAST-MODIFIED:20261104T175902Z
+DESCRIPTION:Arrive 11:30 AM · Starts 12:00 PM\nWhere: Bluhawk Field 1 (Ad
+ ventHealth Sports Park at Bluhawk)\nMap: https://maps.apple.com/?q=16201%2
+ 0Shawnee%20Dr%2C%20Overland%20Park%2C%20KS%2066223\nCalendar: Andrew's Soc
+ cer\n\n— Original notes (playmetrics) —\nKC SURF PRE ECNL U11B at KC A
+ thletics Monaco U11B (Indoor)\nArrive by 11:30 AM\nUniform: Black/Black/Bl
+ ack\nAdventHealth Sports Park at Bluhawk Indoor Turf 1 Field 1
+LAST-MODIFIED:20261205T162351Z
 LOCATION:16201 Shawnee Dr\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
