@@ -8,6 +8,23 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Game vs Dickinson · Oak Park-Carpenter Elem
+DTSTART:20261205T174500Z
+DTEND:20261205T191500Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-376980488@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,game
+DESCRIPTION:Arrive 11:45 AM · Starts 12:00 PM\nWhere: Oak Park-Carpenter 
+ Elem (Oak Park-Carpenter Elementary School)\nMap: https://maps.apple.com/?
+ q=10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nCalendar: Ben'
+ s Basketball\n\n— Original notes (teamsnap) —\nLocation: Oak Park-Carp
+ enter Elementary School\n   (Arrival Time: 11:45 AM (Central Time (US & Ca
+ nada))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:10000 Nieman Rd\, Overland Park\, KS 66214
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚽ Ben's Soccer Game vs KCL Sounders · Merriam Field 6
 DTSTART:20261205T175500Z
 DTEND:20261205T192000Z
@@ -90,6 +107,23 @@ LAST-MODIFIED:20261129T184214Z
 LOCATION:10101 W 141st St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Game vs Black · Oak Park-Carpenter Elem
+DTSTART:20261206T194500Z
+DTEND:20261206T211500Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-376980510@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,game
+DESCRIPTION:Arrive 1:45 PM · Starts 2:00 PM\nWhere: Oak Park-Carpenter El
+ em (Oak Park-Carpenter Elementary School)\nMap: https://maps.apple.com/?q=
+ 10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nCalendar: Ben's 
+ Basketball\n\n— Original notes (teamsnap) —\nLocation: Oak Park-Carpen
+ ter Elementary School\n   (Arrival Time:  1:45 PM (Central Time (US & Cana
+ da))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:10000 Nieman Rd\, Overland Park\, KS 66214
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚽ Andrew's Soccer Practice
 DTSTART:20261208T003000Z
 DTEND:20261208T013000Z
@@ -134,6 +168,22 @@ DESCRIPTION:Starts 6:00 PM\nWhere: Merriam Field B (Merriam Facility)\nMap
  am Facility Field B
 LAST-MODIFIED:20261017T163219Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Practice · OP Elem
+DTSTART:20261209T013000Z
+DTEND:20261209T030000Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-375199433@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 7:30 PM\nWhere: OP Elem (Overland Park Elementary Schoo
+ l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
+ Park%2C%20KS%2066204\nCalendar: Ben's Basketball\n\n— Original notes (te
+ amsnap) —\nLocation: Overland Park Elementary School\n   (Arrival Time: 
+  7:30 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Andrew's Soccer Practice · Scheels Field 11
@@ -243,6 +293,22 @@ DESCRIPTION:Starts 6:00 PM\nWhere: Merriam Field B (Merriam Facility)\nMap
  am Facility Field B
 LAST-MODIFIED:20261017T163219Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Practice · OP Elem
+DTSTART:20261216T000000Z
+DTEND:20261216T020000Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-375199485@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:00 PM\nWhere: OP Elem (Overland Park Elementary Schoo
+ l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
+ Park%2C%20KS%2066204\nCalendar: Ben's Basketball\n\n— Original notes (te
+ amsnap) —\nLocation: Overland Park Elementary School\n   (Arrival Time: 
+  6:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Andrew's Soccer Practice · Scheels Field 11
@@ -1246,6 +1312,22 @@ LAST-MODIFIED:20261022T151647Z
 LOCATION:13700 Switzer Rd\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Practice · OP Elem
+DTSTART:20261202T000000Z
+DTEND:20261202T020000Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-375199364@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:00 PM\nWhere: OP Elem (Overland Park Elementary Schoo
+ l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
+ Park%2C%20KS%2066204\nCalendar: Ben's Basketball\n\n— Original notes (te
+ amsnap) —\nLocation: Overland Park Elementary School\n   (Arrival Time: 
+  6:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚽ Ben's Soccer Practice · Merriam Field B
 DTSTART:20261202T000000Z
 DTEND:20261202T010000Z
@@ -1274,6 +1356,22 @@ DESCRIPTION:Starts 6:30 PM\nMap: https://maps.apple.com/?q=16201%20Shawnee
  Indoor Turf
 LAST-MODIFIED:20261022T151647Z
 LOCATION:16201 Shawnee Dr\, Overland Park\, KS 66223
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Practice · All American Indoor Headquarter
+DTSTART:20261124T220000Z
+DTEND:20261124T233000Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-376686886@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 4:00 PM\nWhere: All American Indoor Headquarter (All Am
+ erican Indoor Sports)\nMap: https://maps.apple.com/?q=8875%20Rosehill%20Rd
+ %2C%20Lenexa%2C%20KS%2066215\nCalendar: Ben's Basketball\n\n— Original n
+ otes (teamsnap) —\nLocation: All American Indoor Sports - Headquarter\n 
+   (Arrival Time:  4:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:8875 Rosehill Rd\, Lenexa\, KS 66215
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏫 No School (Andrew & Ben): Thanksgiving Break
@@ -1380,6 +1478,22 @@ DESCRIPTION:Starts 5:30 PM\nWhere: Paragon Star Field 1\nMap: https://maps
  on Star 1
 LAST-MODIFIED:20261118T185108Z
 LOCATION:1401 NW River Rd\, Lee's Summit\, MO 64081
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Practice · OP Elem
+DTSTART:20261118T000000Z
+DTEND:20261118T020000Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-375199229@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:00 PM\nWhere: OP Elem (Overland Park Elementary Schoo
+ l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
+ Park%2C%20KS%2066204\nCalendar: Ben's Basketball\n\n— Original notes (te
+ amsnap) —\nLocation: Overland Park Elementary School\n   (Arrival Time: 
+  6:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Ben's Soccer Practice · Merriam Field B
@@ -1527,6 +1641,22 @@ DESCRIPTION:Starts 8:15 PM\nWhere: Blue Valley MS (Blue Valley Middle Scho
  :15 PM (Central Time (US & Canada))) 
 LAST-MODIFIED:20261112T181910Z
 LOCATION:5001 W 163rd Ter\, Overland Park\, KS 66085
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Practice · Westridge MS
+DTSTART:20261113T012500Z
+DTEND:20261113T030000Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-375199070@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Arrive 7:25 PM · Starts 7:30 PM\nWhere: Westridge MS (Westrid
+ ge Middle School)\nMap: https://maps.apple.com/?q=9300%20Nieman%20Rd%2C%20
+ Overland%20Park%2C%20KS%2066214\nCalendar: Ben's Basketball\n\n— Origina
+ l notes (teamsnap) —\nLocation: Westridge Middle School\n   (Arrival Tim
+ e:  7:25 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:9300 Nieman Rd\, Overland Park\, KS 66214
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Ben's Basketball Practice · Sunrise Point Elem
@@ -1754,6 +1884,22 @@ LAST-MODIFIED:20261017T163219Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Practice · OP Elem
+DTSTART:20261103T235500Z
+DTEND:20261104T020000Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-375198969@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Arrive 5:55 PM · Starts 6:00 PM\nWhere: OP Elem (Overland Par
+ k Elementary School)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20D
+ r%2C%20Overland%20Park%2C%20KS%2066204\nCalendar: Ben's Basketball\n\n— 
+ Original notes (teamsnap) —\nLocation: Overland Park Elementary School\n
+    (Arrival Time:  5:55 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚽ Andrew's Soccer Practice
 DTSTART:20261103T003000Z
 DTEND:20261103T013000Z
@@ -1798,6 +1944,22 @@ DESCRIPTION:Starts 5:00 PM\nWhere: Heritage Field 14 (Heritage Soccer Park
  ) —\nHeritage Soccer Park 14
 LAST-MODIFIED:20260927T224123Z
 LOCATION:17255 S Lackman Rd\, Olathe\, KS 66062
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Practice · Westridge MS East Gym
+DTSTART:20261027T225500Z
+DTEND:20261028T010000Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-375198798@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Arrive 5:55 PM · Starts 6:00 PM\nWhere: Westridge MS East Gym
+  (Westridge Middle School)\nMap: https://maps.apple.com/?q=9300%20Nieman%2
+ 0Rd%2C%20Overland%20Park%2C%20KS%2066214\nCalendar: Ben's Basketball\n\n
+ — Original notes (teamsnap) —\nLocation: Westridge Middle School - Eas
+ t Gym\n   (Arrival Time:  5:55 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:9300 Nieman Rd\, Overland Park\, KS 66214
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Andrew's Soccer Practice · Scheels Field 11
@@ -1914,6 +2076,22 @@ DESCRIPTION:Starts 6:00 PM\nWhere: Merriam Field B (Merriam Facility)\nMap
  am Facility Field B
 LAST-MODIFIED:20261017T163219Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's Basketball Practice · Westridge MS West Gym
+DTSTART:20261020T225500Z
+DTEND:20261021T010000Z
+DTSTAMP:20261205T161606Z
+UID:ben-basketball-impact:10828989-375198739@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Arrive 5:55 PM · Starts 6:00 PM\nWhere: Westridge MS West Gym
+  (Westridge Middle School)\nMap: https://maps.apple.com/?q=9300%20Nieman%2
+ 0Rd%2C%20Overland%20Park%2C%20KS%2066214\nCalendar: Ben's Basketball\n\n
+ — Original notes (teamsnap) —\nLocation: Westridge Middle School - Wes
+ t Gym\n   (Arrival Time:  5:55 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T161606Z
+LOCATION:9300 Nieman Rd\, Overland Park\, KS 66214
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Andrew's Soccer Practice · Scheels Field 11
