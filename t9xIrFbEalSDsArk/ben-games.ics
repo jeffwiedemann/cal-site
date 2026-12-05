@@ -8,658 +8,678 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's Basketball Game vs Dickinson · Oak Park-Carpenter Elem
+SUMMARY:🏀 Ben's IMPACT Basketball Game vs Dickinson · Oak Park-Carpent
+ er Elem
 DTSTART:20261205T174500Z
 DTEND:20261205T191500Z
-DTSTAMP:20261205T161606Z
+DTSTAMP:20261205T162723Z
 UID:ben-basketball-impact:10828989-376980488@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Basketball,game
 DESCRIPTION:Arrive 11:45 AM · Starts 12:00 PM\nWhere: Oak Park-Carpenter 
  Elem (Oak Park-Carpenter Elementary School)\nMap: https://maps.apple.com/?
- q=10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nCalendar: Ben'
- s Basketball\n\n— Original notes (teamsnap) —\nLocation: Oak Park-Carp
- enter Elementary School\n   (Arrival Time: 11:45 AM (Central Time (US & Ca
- nada))) 
-LAST-MODIFIED:20261205T161606Z
+ q=10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nTeam: IMPACT\n
+ Calendar: Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation:
+  Oak Park-Carpenter Elementary School\n   (Arrival Time: 11:45 AM (Central
+  Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:10000 Nieman Rd\, Overland Park\, KS 66214
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs KCL Sounders · Merriam Field 6
+SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Sounders · Merriam Field 6
 DTSTART:20261205T175500Z
 DTEND:20261205T192000Z
-DTSTAMP:20261019T165921Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer-whitecaps:Game_5349527@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Arrive 11:55 AM · Starts 12:10 PM\nWhere: Merriam Field 6 (Me
  rriam Facility)\nMap: https://maps.apple.com/?q=9701%20W%2067th%20St%2C%20
- Merriam%2C%20KS%2066203\nCalendar: Ben's Soccer\n\n— Original notes (pla
- ymetrics) —\nKCL Sounders at KCL Whitecaps\nArrive by 11:55 AM\nMerriam 
- Facility Field 6
-LAST-MODIFIED:20261019T165921Z
+ Merriam%2C%20KS%2066203\nTeam: Whitecaps\nCalendar: Ben's Soccer\n\n— Or
+ iginal notes (playmetrics) —\nKCL Sounders at KCL Whitecaps\nArrive by 1
+ 1:55 AM\nMerriam Facility Field 6
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's Basketball Game vs Whitworth · Stilwell Elem
+SUMMARY:🏀 Ben's WSE Basketball Game vs Whitworth · Stilwell Elem
 DTSTART:20261205T231500Z
 DTEND:20261206T001500Z
-DTSTAMP:20261129T184214Z
+DTSTAMP:20261205T162723Z
 UID:ben-basketball:9075677-376129254@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Basketball,game
 DESCRIPTION:Starts 5:15 PM\nWhere: Stilwell Elem (Stilwell Elementary Scho
  ol)\nMap: https://maps.apple.com/?q=6410%20W%20199th%20St%2C%20Stilwell%2C
- %20KS%2066085\nCalendar: Ben's Basketball\n\n— Original notes (teamsnap)
-  —\nLocation: Stilwell Elementary School\n  \n Uniform: Black (Arrival T
- ime:  5:15 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261129T184214Z
+ %20KS%2066085\nTeam: WSE · Uniform: Black\nCalendar: Ben's Basketball\n\n
+ — Original notes (teamsnap) —\nLocation: Stilwell Elementary School\n 
+  \n Uniform: Black (Arrival Time:  5:15 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:6410 W 199th St\, Stilwell\, KS 66085
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's Basketball Game vs Black · Oak Park-Carpenter Elem
+SUMMARY:🏀 Ben's IMPACT Basketball Game vs Black · Oak Park-Carpenter E
+ lem
 DTSTART:20261206T194500Z
 DTEND:20261206T211500Z
-DTSTAMP:20261205T161606Z
+DTSTAMP:20261205T162723Z
 UID:ben-basketball-impact:10828989-376980510@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Basketball,game
 DESCRIPTION:Arrive 1:45 PM · Starts 2:00 PM\nWhere: Oak Park-Carpenter El
  em (Oak Park-Carpenter Elementary School)\nMap: https://maps.apple.com/?q=
- 10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nCalendar: Ben's 
- Basketball\n\n— Original notes (teamsnap) —\nLocation: Oak Park-Carpen
- ter Elementary School\n   (Arrival Time:  1:45 PM (Central Time (US & Cana
- da))) 
-LAST-MODIFIED:20261205T161606Z
+ 10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nTeam: IMPACT\nCa
+ lendar: Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation: O
+ ak Park-Carpenter Elementary School\n   (Arrival Time:  1:45 PM (Central T
+ ime (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:10000 Nieman Rd\, Overland Park\, KS 66214
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's Basketball Game vs Byrd · Stilwell Elem
+SUMMARY:🏀 Ben's WSE Basketball Game vs Byrd · Stilwell Elem
 DTSTART:20261212T164500Z
 DTEND:20261212T180000Z
-DTSTAMP:20261129T184214Z
+DTSTAMP:20261205T162723Z
 UID:ben-basketball:9075677-376129281@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Basketball,game
 DESCRIPTION:Arrive 10:45 AM · Starts 11:00 AM\nWhere: Stilwell Elem (Stil
  well Elementary School)\nMap: https://maps.apple.com/?q=6410%20W%20199th%2
- 0St%2C%20Stilwell%2C%20KS%2066085\nCalendar: Ben's Basketball\n\n— Origi
- nal notes (teamsnap) —\nLocation: Stilwell Elementary School\n  \n Unifo
- rm: Black (Arrival Time: 10:45 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261129T184214Z
+ 0St%2C%20Stilwell%2C%20KS%2066085\nTeam: WSE · Uniform: Black\nCalendar: 
+ Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation: Stilwell 
+ Elementary School\n  \n Uniform: Black (Arrival Time: 10:45 AM (Central Ti
+ me (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:6410 W 199th St\, Stilwell\, KS 66085
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs PM Little Llamas · Merriam Field 6
+SUMMARY:⚽ Ben's Whitecaps Soccer Game vs PM Little Llamas · Merriam Fie
+ ld 6
 DTSTART:20261213T214500Z
 DTEND:20261213T231000Z
-DTSTAMP:20261019T165921Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer-whitecaps:Game_5349569@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Arrive 3:45 PM · Starts 4:00 PM\nWhere: Merriam Field 6 (Merr
  iam Facility)\nMap: https://maps.apple.com/?q=9701%20W%2067th%20St%2C%20Me
- rriam%2C%20KS%2066203\nCalendar: Ben's Soccer\n\n— Original notes (playm
- etrics) —\nPM Little Llamas at KCL Whitecaps\nArrive by 3:45 PM\nMerriam
-  Facility Field 6
-LAST-MODIFIED:20261019T165921Z
+ rriam%2C%20KS%2066203\nTeam: Whitecaps\nCalendar: Ben's Soccer\n\n— Orig
+ inal notes (playmetrics) —\nPM Little Llamas at KCL Whitecaps\nArrive by
+  3:45 PM\nMerriam Facility Field 6
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs KCL Crew · Merriam Field 5
+SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Crew · Merriam Field 5
 DTSTART:20261220T190500Z
 DTEND:20261220T203000Z
-DTSTAMP:20261019T165921Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer-whitecaps:Game_5349594@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Arrive 1:05 PM · Starts 1:20 PM\nWhere: Merriam Field 5 (Merr
  iam Facility)\nMap: https://maps.apple.com/?q=9701%20W%2067th%20St%2C%20Me
- rriam%2C%20KS%2066203\nCalendar: Ben's Soccer\n\n— Original notes (playm
- etrics) —\nKCL Whitecaps at KCL Crew\nArrive by 1:05 PM\nMerriam Facilit
- y Field 5
-LAST-MODIFIED:20261019T165921Z
+ rriam%2C%20KS%2066203\nTeam: Whitecaps\nCalendar: Ben's Soccer\n\n— Orig
+ inal notes (playmetrics) —\nKCL Whitecaps at KCL Crew\nArrive by 1:05 PM
+ \nMerriam Facility Field 5
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs KCL Timbers · Merriam Field 5
+SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Timbers · Merriam Field 5
 DTSTART:20261122T201500Z
 DTEND:20261122T214000Z
-DTSTAMP:20261019T165921Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer-whitecaps:Game_5349501@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Arrive 2:15 PM · Starts 2:30 PM\nWhere: Merriam Field 5 (Merr
  iam Facility)\nMap: https://maps.apple.com/?q=9701%20W%2067th%20St%2C%20Me
- rriam%2C%20KS%2066203\nCalendar: Ben's Soccer\n\n— Original notes (playm
- etrics) —\nKCL Timbers at KCL Whitecaps\nArrive by 2:15 PM\nMerriam Faci
- lity Field 5
-LAST-MODIFIED:20261019T165921Z
+ rriam%2C%20KS%2066203\nTeam: Whitecaps\nCalendar: Ben's Soccer\n\n— Orig
+ inal notes (playmetrics) —\nKCL Timbers at KCL Whitecaps\nArrive by 2:15
+  PM\nMerriam Facility Field 5
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's Basketball Game vs Goeglein · Stilwell Elem
+SUMMARY:🏀 Ben's WSE Basketball Game vs Goeglein · Stilwell Elem
 DTSTART:20261121T153000Z
 DTEND:20261121T170000Z
-DTSTAMP:20261107T162611Z
+DTSTAMP:20261205T162723Z
 UID:ben-basketball:9075677-376129214@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Basketball,game
 DESCRIPTION:Arrive 9:30 AM · Starts 9:45 AM\nWhere: Stilwell Elem (Stilwe
  ll Elementary School)\nMap: https://maps.apple.com/?q=6410%20W%20199th%20S
- t%2C%20Stilwell%2C%20KS%2066085\nCalendar: Ben's Basketball\n\n— Origina
- l notes (teamsnap) —\nLocation: Stilwell Elementary School\n  \n Uniform
- : Green (Arrival Time:  9:30 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261107T162611Z
+ t%2C%20Stilwell%2C%20KS%2066085\nTeam: WSE · Uniform: Green\nCalendar: Be
+ n's Basketball\n\n— Original notes (teamsnap) —\nLocation: Stilwell El
+ ementary School\n  \n Uniform: Green (Arrival Time:  9:30 AM (Central Time
+  (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:6410 W 199th St\, Stilwell\, KS 66085
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs KCL Timbers · Merriam Field 6
+SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Timbers · Merriam Field 6
 DTSTART:20261108T192500Z
 DTEND:20261108T205000Z
-DTSTAMP:20261019T165921Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer-whitecaps:Game_5349442@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Arrive 1:25 PM · Starts 1:40 PM\nWhere: Merriam Field 6 (Merr
  iam Facility)\nMap: https://maps.apple.com/?q=9701%20W%2067th%20St%2C%20Me
- rriam%2C%20KS%2066203\nCalendar: Ben's Soccer\n\n— Original notes (playm
- etrics) —\nKCL Whitecaps at KCL Timbers\nArrive by 1:25 PM\nMerriam Faci
- lity Field 6
-LAST-MODIFIED:20261019T165921Z
+ rriam%2C%20KS%2066203\nTeam: Whitecaps\nCalendar: Ben's Soccer\n\n— Orig
+ inal notes (playmetrics) —\nKCL Whitecaps at KCL Timbers\nArrive by 1:25
+  PM\nMerriam Facility Field 6
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs PM Little Llamas · Merriam Field 5
+SUMMARY:⚽ Ben's Whitecaps Soccer Game vs PM Little Llamas · Merriam Fie
+ ld 5
 DTSTART:20261107T214500Z
 DTEND:20261107T231000Z
-DTSTAMP:20261019T165921Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer-whitecaps:Game_5349428@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Arrive 3:45 PM · Starts 4:00 PM\nWhere: Merriam Field 5 (Merr
  iam Facility)\nMap: https://maps.apple.com/?q=9701%20W%2067th%20St%2C%20Me
- rriam%2C%20KS%2066203\nCalendar: Ben's Soccer\n\n— Original notes (playm
- etrics) —\nPM Little Llamas at KCL Whitecaps\nArrive by 3:45 PM\nMerriam
-  Facility Field 5
-LAST-MODIFIED:20261019T165921Z
+ rriam%2C%20KS%2066203\nTeam: Whitecaps\nCalendar: Ben's Soccer\n\n— Orig
+ inal notes (playmetrics) —\nPM Little Llamas at KCL Whitecaps\nArrive by
+  3:45 PM\nMerriam Facility Field 5
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs KCL Crew · Merriam Field 5
+SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Crew · Merriam Field 5
 DTSTART:20261101T201500Z
 DTEND:20261101T214000Z
-DTSTAMP:20261019T165921Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer-whitecaps:Game_5349405@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Arrive 2:15 PM · Starts 2:30 PM\nWhere: Merriam Field 5 (Merr
  iam Facility)\nMap: https://maps.apple.com/?q=9701%20W%2067th%20St%2C%20Me
- rriam%2C%20KS%2066203\nCalendar: Ben's Soccer\n\n— Original notes (playm
- etrics) —\nKCL Whitecaps at KCL Crew\nArrive by 2:15 PM\nMerriam Facilit
- y Field 5
-LAST-MODIFIED:20261019T165921Z
+ rriam%2C%20KS%2066203\nTeam: Whitecaps\nCalendar: Ben's Soccer\n\n— Orig
+ inal notes (playmetrics) —\nKCL Whitecaps at KCL Crew\nArrive by 2:15 PM
+ \nMerriam Facility Field 5
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Reign · BV Rec Field 23
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Reign · BV Rec Field 23
 DTSTART:20261026T220000Z
 DTEND:20261027T001500Z
-DTSTAMP:20261015T150126Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-371514635@kids-calendar-sync
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 5:00 PM · Starts 5:30 PM\nWhere: BV Rec Field 23 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #23\n 
-  \n Uniform: Powder Blue (Arrival Time:  5:00 PM (Central Time (US & Canad
- a))) 
-LAST-MODIFIED:20261015T150126Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers · Uniform: Powder Blu
+ e\nCalendar: Ben's Baseball\n\n— Original notes (teamsnap) —\nLocation
+ : Blue Valley Recreation - Field #23\n  \n Uniform: Powder Blue (Arrival T
+ ime:  5:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs KCL Timbers · Merriam Field 5
+SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Timbers · Merriam Field 5
 DTSTART:20261025T202500Z
 DTEND:20261025T215000Z
-DTSTAMP:20261019T165921Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer-whitecaps:Game_5349378@kids-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Arrive 3:25 PM · Starts 3:40 PM\nWhere: Merriam Field 5 (Merr
  iam Facility)\nMap: https://maps.apple.com/?q=9701%20W%2067th%20St%2C%20Me
- rriam%2C%20KS%2066203\nCalendar: Ben's Soccer\n\n— Original notes (playm
- etrics) —\nKCL Timbers at KCL Whitecaps\nArrive by 3:25 PM\nMerriam Faci
- lity Field 5
-LAST-MODIFIED:20261019T165921Z
+ rriam%2C%20KS%2066203\nTeam: Whitecaps\nCalendar: Ben's Soccer\n\n— Orig
+ inal notes (playmetrics) —\nKCL Timbers at KCL Whitecaps\nArrive by 3:25
+  PM\nMerriam Facility Field 5
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs Dragons · Scheels Field 12N
+SUMMARY:⚽ Ben's HCA Soccer Game vs Dragons · Scheels Field 12N
 DTSTART:20261017T201500Z
 DTEND:20261017T213000Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer:9337407-370816486@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Starts 3:15 PM\nWhere: Scheels Field 12N (Scheels Overland Par
  k Soccer Complex)\nMap: https://maps.apple.com/?q=13700%20Switzer%20Rd%2C%
- 20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Soccer\n\n— Original 
- notes (teamsnap) —\nLocation: Scheels Overland Park Soccer Complex - 12N
- \n   (Arrival Time:  3:15 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ 20Overland%20Park%2C%20KS%2066221\nTeam: HCA\nCalendar: Ben's Soccer\n\n
+ — Original notes (teamsnap) —\nLocation: Scheels Overland Park Soccer 
+ Complex - 12N\n   (Arrival Time:  3:15 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:13700 Switzer Rd\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Blue Bananas - Gold · BV Rec Field 25
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Blue Bananas - Gold · BV Rec F
+ ield 25
 DTSTART:20261014T220000Z
 DTEND:20261015T001500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-371514752@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 5:00 PM · Starts 5:30 PM\nWhere: BV Rec Field 25 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #25\n 
-  \n Uniform: Navy Blue (Arrival Time:  5:00 PM (Central Time (US & Canada)
- )) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers · Uniform: Navy Blue
+ \nCalendar: Ben's Baseball\n\n— Original notes (teamsnap) —\nLocation:
+  Blue Valley Recreation - Field #25\n  \n Uniform: Navy Blue (Arrival Time
+ :  5:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs Lightning · Scheels Field 12S
+SUMMARY:⚽ Ben's HCA Soccer Game vs Lightning · Scheels Field 12S
 DTSTART:20261011T001500Z
 DTEND:20261011T013000Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer:9337407-370816435@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Starts 7:15 PM\nWhere: Scheels Field 12S (Scheels Overland Par
  k Soccer Complex)\nMap: https://maps.apple.com/?q=13700%20Switzer%20Rd%2C%
- 20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Soccer\n\n— Original 
- notes (teamsnap) —\nLocation: Scheels Overland Park Soccer Complex - 12 
- S\n   (Arrival Time:  7:15 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ 20Overland%20Park%2C%20KS%2066221\nTeam: HCA\nCalendar: Ben's Soccer\n\n
+ — Original notes (teamsnap) —\nLocation: Scheels Overland Park Soccer 
+ Complex - 12 S\n   (Arrival Time:  7:15 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:13700 Switzer Rd\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs KC Dirt Dawgs · BV Rec Field 25
+SUMMARY:⚾ Ben's Bombers Baseball Game vs KC Dirt Dawgs · BV Rec Field 2
+ 5
 DTSTART:20261007T000000Z
 DTEND:20261007T021500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-371514538@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 7:00 PM · Starts 7:30 PM\nWhere: BV Rec Field 25 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #25\n 
-  \n Uniform: Powder Blue (Arrival Time:  7:00 PM (Central Time (US & Canad
- a))) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers · Uniform: Powder Blu
+ e\nCalendar: Ben's Baseball\n\n— Original notes (teamsnap) —\nLocation
+ : Blue Valley Recreation - Field #25\n  \n Uniform: Powder Blue (Arrival T
+ ime:  7:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Blue Bananas - Black · BV Rec Field 25
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Blue Bananas - Black · BV Rec 
+ Field 25
 DTSTART:20260930T220000Z
 DTEND:20261001T001500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-371514465@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 5:00 PM · Starts 5:30 PM\nWhere: BV Rec Field 25 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #25\n 
-  \n Uniform: Navy Blue (Arrival Time:  5:00 PM (Central Time (US & Canada)
- )) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers · Uniform: Navy Blue
+ \nCalendar: Ben's Baseball\n\n— Original notes (teamsnap) —\nLocation:
+  Blue Valley Recreation - Field #25\n  \n Uniform: Navy Blue (Arrival Time
+ :  5:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs Mexico · Scheels Field 12N
+SUMMARY:⚽ Ben's HCA Soccer Game vs Mexico · Scheels Field 12N
 DTSTART:20260925T220000Z
 DTEND:20260925T231500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer:9337407-370816342@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Starts 5:00 PM\nWhere: Scheels Field 12N (Scheels Overland Par
  k Soccer Complex)\nMap: https://maps.apple.com/?q=13700%20Switzer%20Rd%2C%
- 20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Soccer\n\n— Original 
- notes (teamsnap) —\nLocation: Scheels Overland Park Soccer Complex - 12 
- N\n   (Arrival Time:  5:00 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ 20Overland%20Park%2C%20KS%2066221\nTeam: HCA\nCalendar: Ben's Soccer\n\n
+ — Original notes (teamsnap) —\nLocation: Scheels Overland Park Soccer 
+ Complex - 12 N\n   (Arrival Time:  5:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:13700 Switzer Rd\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Royals (Beck) · BV Rec Field 25
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Royals (Beck) · BV Rec Field 2
+ 5
 DTSTART:20260924T220000Z
 DTEND:20260925T001500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-371514437@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 5:00 PM · Starts 5:30 PM\nWhere: BV Rec Field 25 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #25\n 
-  \n Uniform: Powder Blue (Arrival Time:  5:00 PM (Central Time (US & Canad
- a))) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers · Uniform: Powder Blu
+ e\nCalendar: Ben's Baseball\n\n— Original notes (teamsnap) —\nLocation
+ : Blue Valley Recreation - Field #25\n  \n Uniform: Powder Blue (Arrival T
+ ime:  5:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs Sunnyside Heritage · Compass Minerals Fi
- eld 5S
+SUMMARY:⚽ Ben's HCA Soccer Game vs Sunnyside Heritage · Compass Mineral
+ s Field 5S
 DTSTART:20260920T180000Z
 DTEND:20260920T191500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer:9337407-370816330@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Starts 1:00 PM\nWhere: Compass Minerals Field 5S (Compass Mine
  rals Sporting Fields)\nMap: https://maps.apple.com/?q=1500%20N%2090th%20St
- %2C%20Kansas%20City%2C%20KS%2066112\nCalendar: Ben's Soccer\n\n— Origina
- l notes (teamsnap) —\nLocation: Compass Minerals Sporting Fields - 5S\n 
-   (Arrival Time:  1:00 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ %2C%20Kansas%20City%2C%20KS%2066112\nTeam: HCA\nCalendar: Ben's Soccer\n\n
+ — Original notes (teamsnap) —\nLocation: Compass Minerals Sporting Fie
+ lds - 5S\n   (Arrival Time:  1:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:1500 N 90th St\, Kansas City\, KS 66112
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Blue Bananas - Gold · BV Rec Field 25
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Blue Bananas - Gold · BV Rec F
+ ield 25
 DTSTART:20260917T000000Z
 DTEND:20260917T021500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-371514336@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 7:00 PM · Starts 7:30 PM\nWhere: BV Rec Field 25 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #25\n 
-  \n Uniform: Navy Blue (Arrival Time:  7:00 PM (Central Time (US & Canada)
- )) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers · Uniform: Navy Blue
+ \nCalendar: Ben's Baseball\n\n— Original notes (teamsnap) —\nLocation:
+  Blue Valley Recreation - Field #25\n  \n Uniform: Navy Blue (Arrival Time
+ :  7:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Reign · BV Rec Field 25
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Reign · BV Rec Field 25
 DTSTART:20260914T220000Z
 DTEND:20260915T001500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-371514218@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 5:00 PM · Starts 5:30 PM\nWhere: BV Rec Field 25 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #25\n 
-  \n Uniform: Light Blue (Arrival Time:  5:00 PM (Central Time (US & Canada
- ))) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers · Uniform: Light Blue
+ \nCalendar: Ben's Baseball\n\n— Original notes (teamsnap) —\nLocation:
+  Blue Valley Recreation - Field #25\n  \n Uniform: Light Blue (Arrival Tim
+ e:  5:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs Team Messi · Garmin Field 6S
+SUMMARY:⚽ Ben's HCA Soccer Game vs Team Messi · Garmin Field 6S
 DTSTART:20260913T170000Z
 DTEND:20260913T181500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer:9337407-370816131@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Starts 12:00 PM\nWhere: Garmin Field 6S (Garmin Olathe Soccer 
  Complex)\nMap: https://maps.apple.com/?q=10541%20S%20Warwick%20St%2C%20Ola
- the%2C%20KS%2066061\nCalendar: Ben's Soccer\n\n— Original notes (teamsna
- p) —\nLocation: Garmin Olathe Soccer Complex - 6S\n   (Arrival Time: 12:
- 00 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ the%2C%20KS%2066061\nTeam: HCA\nCalendar: Ben's Soccer\n\n— Original not
+ es (teamsnap) —\nLocation: Garmin Olathe Soccer Complex - 6S\n   (Arriva
+ l Time: 12:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:10541 S Warwick St\, Olathe\, KS 66061
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs KC Dirt Dawgs · BV Rec Field 25
+SUMMARY:⚾ Ben's Bombers Baseball Game vs KC Dirt Dawgs · BV Rec Field 2
+ 5
 DTSTART:20260904T000000Z
 DTEND:20260904T021500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-371514155@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 7:00 PM · Starts 7:30 PM\nWhere: BV Rec Field 25 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #25\n 
-  \n Uniform: Navy (Arrival Time:  7:00 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers · Uniform: Navy\nCale
+ ndar: Ben's Baseball\n\n— Original notes (teamsnap) —\nLocation: Blue 
+ Valley Recreation - Field #25\n  \n Uniform: Navy (Arrival Time:  7:00 PM 
+ (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Blue Bananas - Black · BV Rec Field 25
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Blue Bananas - Black · BV Rec 
+ Field 25
 DTSTART:20260827T000000Z
 DTEND:20260827T021500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-371513827@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 7:00 PM · Starts 7:30 PM\nWhere: BV Rec Field 25 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #25\n 
-  \n Uniform: Navy (Arrival Time:  7:00 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers · Uniform: Navy\nCale
+ ndar: Ben's Baseball\n\n— Original notes (teamsnap) —\nLocation: Blue 
+ Valley Recreation - Field #25\n  \n Uniform: Navy (Arrival Time:  7:00 PM 
+ (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs Mexico · Compass Minerals Field 4N
+SUMMARY:⚽ Ben's HCA Soccer Game vs Mexico · Compass Minerals Field 4N
 DTSTART:20260822T231500Z
 DTEND:20260823T003000Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer:9337407-370816004@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Starts 6:15 PM\nWhere: Compass Minerals Field 4N (Compass Mine
  rals Sporting Fields)\nMap: https://maps.apple.com/?q=1500%20N%2090th%20St
- %2C%20Kansas%20City%2C%20KS%2066112\nCalendar: Ben's Soccer\n\n— Origina
- l notes (teamsnap) —\nLocation: Compass Minerals Sporting Fields - 4N\n 
-   (Arrival Time:  6:15 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ %2C%20Kansas%20City%2C%20KS%2066112\nTeam: HCA\nCalendar: Ben's Soccer\n\n
+ — Original notes (teamsnap) —\nLocation: Compass Minerals Sporting Fie
+ lds - 4N\n   (Arrival Time:  6:15 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:1500 N 90th St\, Kansas City\, KS 66112
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Blue Bananas - Gold · BV Rec Field 25
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Blue Bananas - Gold · BV Rec F
+ ield 25
 DTSTART:20260819T220000Z
 DTEND:20260820T001500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-371513410@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 5:00 PM · Starts 5:30 PM\nWhere: BV Rec Field 25 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #25\n 
-   (Arrival Time:  5:00 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers\nCalendar: Ben's Baseb
+ all\n\n— Original notes (teamsnap) —\nLocation: Blue Valley Recreation
+  - Field #25\n   (Arrival Time:  5:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs USA Prime · Garmin Field 6S
+SUMMARY:⚽ Ben's HCA Soccer Game vs USA Prime · Garmin Field 6S
 DTSTART:20260816T160000Z
 DTEND:20260816T171500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer:9337407-370815921@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Starts 11:00 AM\nWhere: Garmin Field 6S (Garmin Olathe Soccer 
  Complex)\nMap: https://maps.apple.com/?q=10541%20S%20Warwick%20St%2C%20Ola
- the%2C%20KS%2066061\nCalendar: Ben's Soccer\n\n— Original notes (teamsna
- p) —\nLocation: Garmin Olathe Soccer Complex - 6S\n   (Arrival Time: 11:
- 00 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ the%2C%20KS%2066061\nTeam: HCA\nCalendar: Ben's Soccer\n\n— Original not
+ es (teamsnap) —\nLocation: Garmin Olathe Soccer Complex - 6S\n   (Arriva
+ l Time: 11:00 AM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:10541 S Warwick St\, Olathe\, KS 66061
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Ben's Soccer Game vs Team Messi · Garmin Field 6N
+SUMMARY:⚽ Ben's HCA Soccer Game vs Team Messi · Garmin Field 6N
 DTSTART:20260815T010000Z
 DTEND:20260815T021500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-soccer:9337407-370815846@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Soccer,game
 DESCRIPTION:Starts 8:00 PM\nWhere: Garmin Field 6N (Garmin Olathe Soccer C
  omplex)\nMap: https://maps.apple.com/?q=10541%20S%20Warwick%20St%2C%20Olat
- he%2C%20KS%2066061\nCalendar: Ben's Soccer\n\n— Original notes (teamsnap
- ) —\nLocation: Garmin Olathe Soccer Complex - 6N\n   (Arrival Time:  8:0
- 0 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ he%2C%20KS%2066061\nTeam: HCA\nCalendar: Ben's Soccer\n\n— Original note
+ s (teamsnap) —\nLocation: Garmin Olathe Soccer Complex - 6N\n   (Arrival
+  Time:  8:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:10541 S Warwick St\, Olathe\, KS 66061
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs MNS Meatballs · 3&2 East Field 3
+SUMMARY:⚾ Ben's Bombers Baseball Game vs MNS Meatballs · 3&2 East Field
+  3
 DTSTART:20260711T143000Z
 DTEND:20260711T154500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-369868228@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Starts 9:30 AM\nWhere: 3&2 East Field 3 (3&2 Baseball East Com
  plex)\nMap: https://maps.apple.com/?q=18300%20W%2087th%20St%2C%20Lenexa%2C
- %20KS%2066220\nCalendar: Ben's Baseball\n\n— Original notes (teamsnap) 
- —\nLocation: 3&2 East Complex Fields 1-9 - Field #3\n   (Arrival Time:  
- 9:30 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ %20KS%2066220\nTeam: Bombers\nCalendar: Ben's Baseball\n\n— Original not
+ es (teamsnap) —\nLocation: 3&2 East Complex Fields 1-9 - Field #3\n   (A
+ rrival Time:  9:30 AM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:18300 W 87th St\, Lenexa\, KS 66220
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs KC Dingers · 3&2 East Field 3
+SUMMARY:⚾ Ben's Bombers Baseball Game vs KC Dingers · 3&2 East Field 3
 DTSTART:20260711T123000Z
 DTEND:20260711T141500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-369868154@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 7:30 AM · Starts 8:00 AM\nWhere: 3&2 East Field 3 (3&2
   Baseball East Complex)\nMap: https://maps.apple.com/?q=18300%20W%2087th%2
- 0St%2C%20Lenexa%2C%20KS%2066220\nCalendar: Ben's Baseball\n\n— Original 
- notes (teamsnap) —\nLocation: 3&2 East Complex Fields 1-9 - Field #3\n  
-  (Arrival Time:  7:30 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ 0St%2C%20Lenexa%2C%20KS%2066220\nTeam: Bombers\nCalendar: Ben's Baseball\n
+ \n— Original notes (teamsnap) —\nLocation: 3&2 East Complex Fields 1-9
+  - Field #3\n   (Arrival Time:  7:30 AM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:18300 W 87th St\, Lenexa\, KS 66220
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs TBD · BV Rec Field 18
+SUMMARY:⚾ Ben's Bombers Baseball Game vs TBD · BV Rec Field 18
 DTSTART:20260628T190000Z
 DTEND:20260628T204500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-369612827@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 2:00 PM · Starts 2:30 PM\nWhere: BV Rec Field 18 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field 18\n  
-  (Arrival Time:  2:00 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers\nCalendar: Ben's Baseb
+ all\n\n— Original notes (teamsnap) —\nLocation: Blue Valley Recreation
+  - Field 18\n   (Arrival Time:  2:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Tournament: Future Stars Tournament · BV Rec F
- ield 18
+SUMMARY:⚾ Ben's Bombers Baseball Tournament: Future Stars Tournament · 
+ BV Rec Field 18
 DTSTART:20260628T130000Z
 DTEND:20260628T173000Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-368208810@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,tournament
 DESCRIPTION:Arrive 8:00 AM · Starts 8:30 AM\nWhere: BV Rec Field 18 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field 18\n  
-  (Arrival Time:  8:00 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers\nCalendar: Ben's Baseb
+ all\n\n— Original notes (teamsnap) —\nLocation: Blue Valley Recreation
+  - Field 18\n   (Arrival Time:  8:00 AM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Prodigy Showstoppers - Trowbridge · BV
-  Rec Field 18
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Prodigy Showstoppers - Trowbrid
+ ge · BV Rec Field 18
 DTSTART:20260627T190000Z
 DTEND:20260627T204500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-369457918@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 2:00 PM · Starts 2:30 PM\nWhere: BV Rec Field 18 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #18\n 
-   (Arrival Time:  2:00 PM (Central Time (US & Canada))) \n\nAssignments:\n
- \nSnacks : Payne Albrecht\n\n
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers\nCalendar: Ben's Baseb
+ all\n\n— Original notes (teamsnap) —\nLocation: Blue Valley Recreation
+  - Field #18\n   (Arrival Time:  2:00 PM (Central Time (US & Canada))) \n
+ \nAssignments:\n\nSnacks : Payne Albrecht\n\n
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Kings - Motyka · BV Rec Field 18
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Kings - Motyka · BV Rec Field 
+ 18
 DTSTART:20260627T143000Z
 DTEND:20260627T161500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-369457882@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 9:30 AM · Starts 10:00 AM\nWhere: BV Rec Field 18 (Blu
  e Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St
- %2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Ori
- ginal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #18\n
-    (Arrival Time:  9:30 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ %2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers\nCalendar: Ben's Base
+ ball\n\n— Original notes (teamsnap) —\nLocation: Blue Valley Recreatio
+ n - Field #18\n   (Arrival Time:  9:30 AM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Royals (Beck) · BV Rec Field 13
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Royals (Beck) · BV Rec Field 1
+ 3
 DTSTART:20260624T000000Z
 DTEND:20260624T014500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-366133710@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 7:00 PM · Starts 7:30 PM\nWhere: BV Rec Field 13 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #13\n 
-   (Arrival Time:  7:00 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers\nCalendar: Ben's Baseb
+ all\n\n— Original notes (teamsnap) —\nLocation: Blue Valley Recreation
+  - Field #13\n   (Arrival Time:  7:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Penny · BV Rec Field 20
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Penny · BV Rec Field 20
 DTSTART:20260618T223000Z
 DTEND:20260619T001500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-366133684@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 5:30 PM · Starts 6:00 PM\nWhere: BV Rec Field 20 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #20\n 
-   (Arrival Time:  5:30 PM (Central Time (US & Canada))) \n\nAssignments:\n
- \nSnacks : Grant Grothe\n\n
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers\nCalendar: Ben's Baseb
+ all\n\n— Original notes (teamsnap) —\nLocation: Blue Valley Recreation
+  - Field #20\n   (Arrival Time:  5:30 PM (Central Time (US & Canada))) \n
+ \nAssignments:\n\nSnacks : Grant Grothe\n\n
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚾ Ben's Baseball Game vs Blue Bananas - Fiene · BV Rec Field 19
+SUMMARY:⚾ Ben's Bombers Baseball Game vs Blue Bananas - Fiene · BV Rec 
+ Field 19
 DTSTART:20260608T223000Z
 DTEND:20260609T001500Z
-DTSTAMP:20260927T224123Z
+DTSTAMP:20261205T162723Z
 UID:ben-baseball:9335060-366133639@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Baseball,game
 DESCRIPTION:Arrive 5:30 PM · Starts 6:00 PM\nWhere: BV Rec Field 19 (Blue
   Valley Recreation)\nMap: https://maps.apple.com/?q=9701%20W%20137th%20St%
- 2C%20Overland%20Park%2C%20KS%2066221\nCalendar: Ben's Baseball\n\n— Orig
- inal notes (teamsnap) —\nLocation: Blue Valley Recreation - Field #19\n 
-   (Arrival Time:  5:30 PM (Central Time (US & Canada))) \n\nAssignments:\n
- \nSnacks : Payne Albrecht\n\n
-LAST-MODIFIED:20260927T224123Z
+ 2C%20Overland%20Park%2C%20KS%2066221\nTeam: Bombers\nCalendar: Ben's Baseb
+ all\n\n— Original notes (teamsnap) —\nLocation: Blue Valley Recreation
+  - Field #19\n   (Arrival Time:  5:30 PM (Central Time (US & Canada))) \n
+ \nAssignments:\n\nSnacks : Payne Albrecht\n\n
+LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 137th St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
