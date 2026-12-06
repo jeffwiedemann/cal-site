@@ -8,56 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's IMPACT Basketball Game vs Dickinson · Oak Park-Carpent
- er Elem
-DTSTART:20261205T174500Z
-DTEND:20261205T191500Z
-DTSTAMP:20261205T162723Z
-UID:ben-basketball-impact:10828989-376980488@kids-calendar-sync
-SEQUENCE:1
-CATEGORIES:Ben,Basketball,game
-DESCRIPTION:Arrive 11:45 AM · Starts 12:00 PM\nWhere: Oak Park-Carpenter 
- Elem (Oak Park-Carpenter Elementary School)\nMap: https://maps.apple.com/?
- q=10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nTeam: IMPACT\n
- Calendar: Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation:
-  Oak Park-Carpenter Elementary School\n   (Arrival Time: 11:45 AM (Central
-  Time (US & Canada))) 
-LAST-MODIFIED:20261205T162723Z
-LOCATION:10000 Nieman Rd\, Overland Park\, KS 66214
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Sounders · Merriam Field 6
-DTSTART:20261205T175500Z
-DTEND:20261205T192000Z
-DTSTAMP:20261205T162723Z
-UID:ben-soccer-whitecaps:Game_5349527@kids-calendar-sync
-SEQUENCE:1
-CATEGORIES:Ben,Soccer,game
-DESCRIPTION:Arrive 11:55 AM · Starts 12:10 PM\nWhere: Merriam Field 6 (Me
- rriam Facility)\nMap: https://maps.apple.com/?q=9701%20W%2067th%20St%2C%20
- Merriam%2C%20KS%2066203\nTeam: Whitecaps\nCalendar: Ben's Soccer\n\n— Or
- iginal notes (playmetrics) —\nKCL Sounders at KCL Whitecaps\nArrive by 1
- 1:55 AM\nMerriam Facility Field 6
-LAST-MODIFIED:20261205T162723Z
-LOCATION:9701 W 67th St\, Merriam\, KS 66203
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Ben's WSE Basketball Game vs Whitworth · Stilwell Elem
-DTSTART:20261205T231500Z
-DTEND:20261206T001500Z
-DTSTAMP:20261205T162723Z
-UID:ben-basketball:9075677-376129254@kids-calendar-sync
-SEQUENCE:2
-CATEGORIES:Ben,Basketball,game
-DESCRIPTION:Starts 5:15 PM\nWhere: Stilwell Elem (Stilwell Elementary Scho
- ol)\nMap: https://maps.apple.com/?q=6410%20W%20199th%20St%2C%20Stilwell%2C
- %20KS%2066085\nTeam: WSE · Uniform: Black\nCalendar: Ben's Basketball\n\n
- — Original notes (teamsnap) —\nLocation: Stilwell Elementary School\n 
-  \n Uniform: Black (Arrival Time:  5:15 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261205T162723Z
-LOCATION:6410 W 199th St\, Stilwell\, KS 66085
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏀 Ben's IMPACT Basketball Game vs Black · Oak Park-Carpenter E
  lem
 DTSTART:20261206T194500Z
@@ -124,6 +74,56 @@ DESCRIPTION:Arrive 1:05 PM · Starts 1:20 PM\nWhere: Merriam Field 5 (Merr
  \nMerriam Facility Field 5
 LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's WSE Basketball Game vs Whitworth · Stilwell Elem
+DTSTART:20261205T231500Z
+DTEND:20261206T001500Z
+DTSTAMP:20261205T162723Z
+UID:ben-basketball:9075677-376129254@kids-calendar-sync
+SEQUENCE:2
+CATEGORIES:Ben,Basketball,game
+DESCRIPTION:Starts 5:15 PM\nWhere: Stilwell Elem (Stilwell Elementary Scho
+ ol)\nMap: https://maps.apple.com/?q=6410%20W%20199th%20St%2C%20Stilwell%2C
+ %20KS%2066085\nTeam: WSE · Uniform: Black\nCalendar: Ben's Basketball\n\n
+ — Original notes (teamsnap) —\nLocation: Stilwell Elementary School\n 
+  \n Uniform: Black (Arrival Time:  5:15 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
+LOCATION:6410 W 199th St\, Stilwell\, KS 66085
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Sounders · Merriam Field 6
+DTSTART:20261205T175500Z
+DTEND:20261205T192000Z
+DTSTAMP:20261205T162723Z
+UID:ben-soccer-whitecaps:Game_5349527@kids-calendar-sync
+SEQUENCE:1
+CATEGORIES:Ben,Soccer,game
+DESCRIPTION:Arrive 11:55 AM · Starts 12:10 PM\nWhere: Merriam Field 6 (Me
+ rriam Facility)\nMap: https://maps.apple.com/?q=9701%20W%2067th%20St%2C%20
+ Merriam%2C%20KS%2066203\nTeam: Whitecaps\nCalendar: Ben's Soccer\n\n— Or
+ iginal notes (playmetrics) —\nKCL Sounders at KCL Whitecaps\nArrive by 1
+ 1:55 AM\nMerriam Facility Field 6
+LAST-MODIFIED:20261205T162723Z
+LOCATION:9701 W 67th St\, Merriam\, KS 66203
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Game vs Dickinson · Oak Park-Carpent
+ er Elem
+DTSTART:20261205T174500Z
+DTEND:20261205T191500Z
+DTSTAMP:20261205T162723Z
+UID:ben-basketball-impact:10828989-376980488@kids-calendar-sync
+SEQUENCE:1
+CATEGORIES:Ben,Basketball,game
+DESCRIPTION:Arrive 11:45 AM · Starts 12:00 PM\nWhere: Oak Park-Carpenter 
+ Elem (Oak Park-Carpenter Elementary School)\nMap: https://maps.apple.com/?
+ q=10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nTeam: IMPACT\n
+ Calendar: Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation:
+  Oak Park-Carpenter Elementary School\n   (Arrival Time: 11:45 AM (Central
+  Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
+LOCATION:10000 Nieman Rd\, Overland Park\, KS 66214
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Timbers · Merriam Field 5

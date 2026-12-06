@@ -8,41 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🏀 Andrew's WSE Basketball Game vs Grothe · Blue Valley Academy
-  Gym
-DTSTART:20261205T191000Z
-DTEND:20261205T201000Z
-DTSTAMP:20261205T162723Z
-UID:andrew-basketball:9030749-376127042@kids-calendar-sync
-SEQUENCE:2
-CATEGORIES:Andrew,Basketball,game
-DESCRIPTION:Starts 1:10 PM\nWhere: Blue Valley Academy Gym\nMap: https://m
- aps.apple.com/?q=7500%20W%20149th%20Terr%2C%20Overland%20Park%2C%20KS%2066
- 223\nTeam: WSE · Uniform: White\nCalendar: Andrew's Basketball\n\n— Ori
- ginal notes (teamsnap) —\nLocation: Blue Valley Academy Gym\n  \n Unifor
- m: White (Arrival Time:  1:10 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261205T162723Z
-LOCATION:7500 W 149th Terr\, Overland Park\, KS 66223
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⚽ Andrew's Surf Soccer Game vs KC SURF PRE - ECNL U12B · New Ce
- ntury FieldHouse Turf Field
-DTSTART:20261206T013000Z
-DTEND:20261206T030000Z
-DTSTAMP:20261205T162723Z
-UID:andrew-soccer:Game_5422702@kids-calendar-sync
-SEQUENCE:1
-CATEGORIES:Andrew,Soccer,game
-DESCRIPTION:Arrive 7:30 PM · Starts 8:00 PM\nWhere: New Century FieldHous
- e Turf Field\nMap: https://maps.apple.com/?q=551%20New%20Century%20Pkwy%2C
- %20New%20Century%2C%20KS%2066031\nTeam: Surf · Uniform: White/Blue/White
- \nCalendar: Andrew's Soccer\n\n— Original notes (playmetrics) —\nKC SU
- RF PRE - ECNL U12B at KC SURF PRE ECNL U11B (Indoor)\nArrive by 7:30 PM\nU
- niform: White/Blue/White\nNew Century FieldHouse Turf Field
-LAST-MODIFIED:20261205T162723Z
-LOCATION:551 New Century Pkwy\, New Century\, KS 66031
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏀 Andrew's WSE Basketball Game vs Kiene · Harmony Middle Schoo
  l
 DTSTART:20261206T181000Z
@@ -151,6 +116,41 @@ DESCRIPTION:Arrive 5:30 PM · Starts 6:00 PM\nWhere: New Century FieldHous
  niform: White/Blue/White\nNew Century FieldHouse Turf Field
 LAST-MODIFIED:20261205T162723Z
 LOCATION:551 New Century Pkwy\, New Century\, KS 66031
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Andrew's Surf Soccer Game vs KC SURF PRE - ECNL U12B · New Ce
+ ntury FieldHouse Turf Field
+DTSTART:20261206T013000Z
+DTEND:20261206T030000Z
+DTSTAMP:20261205T162723Z
+UID:andrew-soccer:Game_5422702@kids-calendar-sync
+SEQUENCE:1
+CATEGORIES:Andrew,Soccer,game
+DESCRIPTION:Arrive 7:30 PM · Starts 8:00 PM\nWhere: New Century FieldHous
+ e Turf Field\nMap: https://maps.apple.com/?q=551%20New%20Century%20Pkwy%2C
+ %20New%20Century%2C%20KS%2066031\nTeam: Surf · Uniform: White/Blue/White
+ \nCalendar: Andrew's Soccer\n\n— Original notes (playmetrics) —\nKC SU
+ RF PRE - ECNL U12B at KC SURF PRE ECNL U11B (Indoor)\nArrive by 7:30 PM\nU
+ niform: White/Blue/White\nNew Century FieldHouse Turf Field
+LAST-MODIFIED:20261205T162723Z
+LOCATION:551 New Century Pkwy\, New Century\, KS 66031
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Andrew's WSE Basketball Game vs Grothe · Blue Valley Academy
+  Gym
+DTSTART:20261205T191000Z
+DTEND:20261205T201000Z
+DTSTAMP:20261205T162723Z
+UID:andrew-basketball:9030749-376127042@kids-calendar-sync
+SEQUENCE:2
+CATEGORIES:Andrew,Basketball,game
+DESCRIPTION:Starts 1:10 PM\nWhere: Blue Valley Academy Gym\nMap: https://m
+ aps.apple.com/?q=7500%20W%20149th%20Terr%2C%20Overland%20Park%2C%20KS%2066
+ 223\nTeam: WSE · Uniform: White\nCalendar: Andrew's Basketball\n\n— Ori
+ ginal notes (teamsnap) —\nLocation: Blue Valley Academy Gym\n  \n Unifor
+ m: White (Arrival Time:  1:10 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
+LOCATION:7500 W 149th Terr\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Andrew's WSE Basketball Game vs Snyder · Blue Valley Academy
