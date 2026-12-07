@@ -8,24 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's IMPACT Basketball Game vs Black · Oak Park-Carpenter E
- lem
-DTSTART:20261206T194500Z
-DTEND:20261206T211500Z
-DTSTAMP:20261205T162723Z
-UID:ben-basketball-impact:10828989-376980510@kids-calendar-sync
-SEQUENCE:1
-CATEGORIES:Ben,Basketball,game
-DESCRIPTION:Arrive 1:45 PM · Starts 2:00 PM\nWhere: Oak Park-Carpenter El
- em (Oak Park-Carpenter Elementary School)\nMap: https://maps.apple.com/?q=
- 10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nTeam: IMPACT\nCa
- lendar: Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation: O
- ak Park-Carpenter Elementary School\n   (Arrival Time:  1:45 PM (Central T
- ime (US & Canada))) 
-LAST-MODIFIED:20261205T162723Z
-LOCATION:10000 Nieman Rd\, Overland Park\, KS 66214
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏀 Ben's WSE Basketball Game vs Byrd · Stilwell Elem
 DTSTART:20261212T164500Z
 DTEND:20261212T180000Z
@@ -74,6 +56,24 @@ DESCRIPTION:Arrive 1:05 PM · Starts 1:20 PM\nWhere: Merriam Field 5 (Merr
  \nMerriam Facility Field 5
 LAST-MODIFIED:20261205T162723Z
 LOCATION:9701 W 67th St\, Merriam\, KS 66203
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Game vs Black · Oak Park-Carpenter E
+ lem
+DTSTART:20261206T194500Z
+DTEND:20261206T211500Z
+DTSTAMP:20261205T162723Z
+UID:ben-basketball-impact:10828989-376980510@kids-calendar-sync
+SEQUENCE:1
+CATEGORIES:Ben,Basketball,game
+DESCRIPTION:Arrive 1:45 PM · Starts 2:00 PM\nWhere: Oak Park-Carpenter El
+ em (Oak Park-Carpenter Elementary School)\nMap: https://maps.apple.com/?q=
+ 10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nTeam: IMPACT\nCa
+ lendar: Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation: O
+ ak Park-Carpenter Elementary School\n   (Arrival Time:  1:45 PM (Central T
+ ime (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
+LOCATION:10000 Nieman Rd\, Overland Park\, KS 66214
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Ben's WSE Basketball Game vs Whitworth · Stilwell Elem

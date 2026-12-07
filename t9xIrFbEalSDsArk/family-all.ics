@@ -8,41 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🏀 Andrew's WSE Basketball Game vs Kiene · Harmony Middle Schoo
- l
-DTSTART:20261206T181000Z
-DTEND:20261206T191000Z
-DTSTAMP:20261205T162723Z
-UID:andrew-basketball:9030749-376127194@kids-calendar-sync
-SEQUENCE:2
-CATEGORIES:Andrew,Basketball,game
-DESCRIPTION:Starts 12:10 PM\nWhere: Harmony Middle School\nMap: https://ma
- ps.apple.com/?q=10101%20W%20141st%20St%2C%20Overland%20Park%2C%20KS%206622
- 1\nTeam: WSE · Uniform: Black\nCalendar: Andrew's Basketball\n\n— Origi
- nal notes (teamsnap) —\nLocation: Harmony Middle School\n  \n Uniform: B
- lack (Arrival Time: 12:10 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261205T162723Z
-LOCATION:10101 W 141st St\, Overland Park\, KS 66221
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Ben's IMPACT Basketball Game vs Black · Oak Park-Carpenter E
- lem
-DTSTART:20261206T194500Z
-DTEND:20261206T211500Z
-DTSTAMP:20261205T162723Z
-UID:ben-basketball-impact:10828989-376980510@kids-calendar-sync
-SEQUENCE:1
-CATEGORIES:Ben,Basketball,game
-DESCRIPTION:Arrive 1:45 PM · Starts 2:00 PM\nWhere: Oak Park-Carpenter El
- em (Oak Park-Carpenter Elementary School)\nMap: https://maps.apple.com/?q=
- 10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nTeam: IMPACT\nCa
- lendar: Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation: O
- ak Park-Carpenter Elementary School\n   (Arrival Time:  1:45 PM (Central T
- ime (US & Canada))) 
-LAST-MODIFIED:20261205T162723Z
-LOCATION:10000 Nieman Rd\, Overland Park\, KS 66214
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Andrew's Surf Soccer Practice · Bluhawk Indoor Turf
 DTSTART:20261208T003000Z
 DTEND:20261208T013000Z
@@ -1200,6 +1165,41 @@ SEQUENCE:0
 CATEGORIES:Both,School,no_school
 DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20261203T123721Z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Game vs Black · Oak Park-Carpenter E
+ lem
+DTSTART:20261206T194500Z
+DTEND:20261206T211500Z
+DTSTAMP:20261205T162723Z
+UID:ben-basketball-impact:10828989-376980510@kids-calendar-sync
+SEQUENCE:1
+CATEGORIES:Ben,Basketball,game
+DESCRIPTION:Arrive 1:45 PM · Starts 2:00 PM\nWhere: Oak Park-Carpenter El
+ em (Oak Park-Carpenter Elementary School)\nMap: https://maps.apple.com/?q=
+ 10000%20Nieman%20Rd%2C%20Overland%20Park%2C%20KS%2066214\nTeam: IMPACT\nCa
+ lendar: Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation: O
+ ak Park-Carpenter Elementary School\n   (Arrival Time:  1:45 PM (Central T
+ ime (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
+LOCATION:10000 Nieman Rd\, Overland Park\, KS 66214
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Andrew's WSE Basketball Game vs Kiene · Harmony Middle Schoo
+ l
+DTSTART:20261206T181000Z
+DTEND:20261206T191000Z
+DTSTAMP:20261205T162723Z
+UID:andrew-basketball:9030749-376127194@kids-calendar-sync
+SEQUENCE:2
+CATEGORIES:Andrew,Basketball,game
+DESCRIPTION:Starts 12:10 PM\nWhere: Harmony Middle School\nMap: https://ma
+ ps.apple.com/?q=10101%20W%20141st%20St%2C%20Overland%20Park%2C%20KS%206622
+ 1\nTeam: WSE · Uniform: Black\nCalendar: Andrew's Basketball\n\n— Origi
+ nal notes (teamsnap) —\nLocation: Harmony Middle School\n  \n Uniform: B
+ lack (Arrival Time: 12:10 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
+LOCATION:10101 W 141st St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Andrew's Surf Soccer Game vs KC SURF PRE - ECNL U12B · New Ce
