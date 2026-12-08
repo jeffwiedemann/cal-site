@@ -8,38 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:⚽ Andrew's Surf Soccer Practice · Bluhawk Indoor Turf
-DTSTART:20261208T003000Z
-DTEND:20261208T013000Z
-DTSTAMP:20261205T162723Z
-UID:andrew-soccer:Practice_13622747@kids-calendar-sync
-SEQUENCE:2
-CATEGORIES:Andrew,Soccer,practice
-DESCRIPTION:Starts 6:30 PM\nWhere: Bluhawk Indoor Turf (AdventHealth Sport
- s Park at Bluhawk)\nMap: https://maps.apple.com/?q=16201%20Shawnee%20Dr%2C
- %20Overland%20Park%2C%20KS%2066223\nTeam: Surf\nCalendar: Andrew's Soccer
- \n\n— Original notes (playmetrics) —\nAdventHealth Sports Park at Bluh
- awk Indoor Turf
-LAST-MODIFIED:20261205T162723Z
-LOCATION:16201 Shawnee Dr\, Overland Park\, KS 66223
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Andrew's WSE Basketball Practice · Pleasant Ridge MS Aux Gym
-DTSTART:20261208T010500Z
-DTEND:20261208T020500Z
-DTSTAMP:20261205T162723Z
-UID:andrew-basketball:9030749-375261885@kids-calendar-sync
-SEQUENCE:1
-CATEGORIES:Andrew,Basketball,practice
-DESCRIPTION:Starts 7:05 PM\nWhere: Pleasant Ridge MS Aux Gym (Pleasant Rid
- ge Middle School)\nMap: https://maps.apple.com/?q=9000%20W%20165th%20St%2C
- %20Overland%20Park%2C%20KS%2066085\nTeam: WSE\nCalendar: Andrew's Basketba
- ll\n\n— Original notes (teamsnap) —\nLocation: Pleasant Ridge Middle S
- chool - Aux Gym\n   (Arrival Time:  7:05 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261205T162723Z
-LOCATION:9000 W 165th St\, Overland Park\, KS 66085
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Ben's Whitecaps Soccer Practice · Merriam Field B
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
@@ -1165,6 +1133,38 @@ SEQUENCE:0
 CATEGORIES:Both,School,no_school
 DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20261203T123721Z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Andrew's WSE Basketball Practice · Pleasant Ridge MS Aux Gym
+DTSTART:20261208T010500Z
+DTEND:20261208T020500Z
+DTSTAMP:20261205T162723Z
+UID:andrew-basketball:9030749-375261885@kids-calendar-sync
+SEQUENCE:1
+CATEGORIES:Andrew,Basketball,practice
+DESCRIPTION:Starts 7:05 PM\nWhere: Pleasant Ridge MS Aux Gym (Pleasant Rid
+ ge Middle School)\nMap: https://maps.apple.com/?q=9000%20W%20165th%20St%2C
+ %20Overland%20Park%2C%20KS%2066085\nTeam: WSE\nCalendar: Andrew's Basketba
+ ll\n\n— Original notes (teamsnap) —\nLocation: Pleasant Ridge Middle S
+ chool - Aux Gym\n   (Arrival Time:  7:05 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
+LOCATION:9000 W 165th St\, Overland Park\, KS 66085
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Andrew's Surf Soccer Practice · Bluhawk Indoor Turf
+DTSTART:20261208T003000Z
+DTEND:20261208T013000Z
+DTSTAMP:20261205T162723Z
+UID:andrew-soccer:Practice_13622747@kids-calendar-sync
+SEQUENCE:2
+CATEGORIES:Andrew,Soccer,practice
+DESCRIPTION:Starts 6:30 PM\nWhere: Bluhawk Indoor Turf (AdventHealth Sport
+ s Park at Bluhawk)\nMap: https://maps.apple.com/?q=16201%20Shawnee%20Dr%2C
+ %20Overland%20Park%2C%20KS%2066223\nTeam: Surf\nCalendar: Andrew's Soccer
+ \n\n— Original notes (playmetrics) —\nAdventHealth Sports Park at Bluh
+ awk Indoor Turf
+LAST-MODIFIED:20261205T162723Z
+LOCATION:16201 Shawnee Dr\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Ben's IMPACT Basketball Game vs Black · Oak Park-Carpenter E
