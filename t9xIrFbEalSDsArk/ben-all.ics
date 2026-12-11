@@ -117,6 +117,51 @@ DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20260927T222647Z
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 Ben's WSE Basketball Tournament: Blue Valley Pre season baske
+ tball tournament
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+DTSTAMP:20261211T032739Z
+UID:ben-basketball:9075677-377350004@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,tournament
+DESCRIPTION:Map: https://maps.apple.com/?q=TBD\nTeam: WSE\nCalendar: Ben's
+  Basketball\n\n— Original notes (teamsnap) —\n(Arrival Time:  9:30 AM 
+ (Central Time (US & Canada))) 
+LAST-MODIFIED:20261211T032739Z
+LOCATION:TBD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's WSE Basketball Tournament: Blue Valley Pre season baske
+ tball tournament
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20261211T032739Z
+UID:ben-basketball:9075677-377350005@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,tournament
+DESCRIPTION:Map: https://maps.apple.com/?q=TBD\nTeam: WSE\nCalendar: Ben's
+  Basketball\n\n— Original notes (teamsnap) —\n(Arrival Time:  9:30 AM 
+ (Central Time (US & Canada))) 
+LAST-MODIFIED:20261211T032739Z
+LOCATION:TBD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's WSE Basketball Tournament: Blue Valley Pre season baske
+ tball tournament
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+DTSTAMP:20261211T032739Z
+UID:ben-basketball:9075677-377350006@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,tournament
+DESCRIPTION:Map: https://maps.apple.com/?q=TBD\nTeam: WSE\nCalendar: Ben's
+  Basketball\n\n— Original notes (teamsnap) —\n(Arrival Time:  9:30 AM 
+ (Central Time (US & Canada))) 
+LAST-MODIFIED:20261211T032739Z
+LOCATION:TBD
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Crew · Merriam Field 5
 DTSTART:20261220T190500Z
 DTEND:20261220T203000Z

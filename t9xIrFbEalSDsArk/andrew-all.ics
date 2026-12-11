@@ -87,6 +87,51 @@ DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20260927T222647Z
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 Andrew's WSE Basketball Tournament: TBA- Pre season Blur Vall
+ ey Rec Basketball Tournament · TBD
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+DTSTAMP:20261211T032739Z
+UID:andrew-basketball:9030749-377349964@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Andrew,Basketball,tournament
+DESCRIPTION:Where: TBD\nMap: https://maps.apple.com/?q=TBD\nTeam: WSE\nCal
+ endar: Andrew's Basketball\n\n— Original notes (teamsnap) —\nLocation:
+  TBD\n   (Arrival Time:  9:25 AM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261211T032739Z
+LOCATION:TBD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Andrew's WSE Basketball Tournament: TBA- Pre season Blur Vall
+ ey Rec Basketball Tournament · TBD
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20261211T032739Z
+UID:andrew-basketball:9030749-377349965@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Andrew,Basketball,tournament
+DESCRIPTION:Where: TBD\nMap: https://maps.apple.com/?q=TBD\nTeam: WSE\nCal
+ endar: Andrew's Basketball\n\n— Original notes (teamsnap) —\nLocation:
+  TBD\n   (Arrival Time:  9:25 AM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261211T032739Z
+LOCATION:TBD
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Andrew's WSE Basketball Tournament: TBA- Pre season Blur Vall
+ ey Rec Basketball Tournament · TBD
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+DTSTAMP:20261211T032739Z
+UID:andrew-basketball:9030749-377349966@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Andrew,Basketball,tournament
+DESCRIPTION:Where: TBD\nMap: https://maps.apple.com/?q=TBD\nTeam: WSE\nCal
+ endar: Andrew's Basketball\n\n— Original notes (teamsnap) —\nLocation:
+  TBD\n   (Arrival Time:  9:25 AM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261211T032739Z
+LOCATION:TBD
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏫 No School (Andrew & Ben): Winter Break
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261226
