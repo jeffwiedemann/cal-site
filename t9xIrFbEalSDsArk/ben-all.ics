@@ -8,22 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's WSE Basketball Practice · Timber Creek Elem
-DTSTART:20261212T010500Z
-DTEND:20261212T020500Z
-DTSTAMP:20261205T162723Z
-UID:ben-basketball:9075677-375261659@kids-calendar-sync
-SEQUENCE:1
-CATEGORIES:Ben,Basketball,practice
-DESCRIPTION:Starts 7:05 PM\nWhere: Timber Creek Elem (Timber Creek Element
- ary School)\nMap: https://maps.apple.com/?q=16451%20Flint%20St%2C%20Overla
- nd%20Park%2C%20KS%2066221\nTeam: WSE\nCalendar: Ben's Basketball\n\n— Or
- iginal notes (teamsnap) —\nLocation: Timber Creek Elementary School\n   
- (Arrival Time:  7:05 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261205T162723Z
-LOCATION:16451 Flint St\, Overland Park\, KS 66221
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏀 Ben's WSE Basketball Game vs Byrd · Stilwell Elem
 DTSTART:20261212T164500Z
 DTEND:20261212T180000Z
@@ -670,6 +654,22 @@ SEQUENCE:0
 CATEGORIES:Both,School,no_school
 DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20261203T123721Z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's WSE Basketball Practice · Timber Creek Elem
+DTSTART:20261212T010500Z
+DTEND:20261212T020500Z
+DTSTAMP:20261205T162723Z
+UID:ben-basketball:9075677-375261659@kids-calendar-sync
+SEQUENCE:1
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 7:05 PM\nWhere: Timber Creek Elem (Timber Creek Element
+ ary School)\nMap: https://maps.apple.com/?q=16451%20Flint%20St%2C%20Overla
+ nd%20Park%2C%20KS%2066221\nTeam: WSE\nCalendar: Ben's Basketball\n\n— Or
+ iginal notes (teamsnap) —\nLocation: Timber Creek Elementary School\n   
+ (Arrival Time:  7:05 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
+LOCATION:16451 Flint St\, Overland Park\, KS 66221
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Ben's IMPACT Basketball Practice · OP Elem
