@@ -8,23 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's WSE Basketball Game vs Byrd · Stilwell Elem
-DTSTART:20261212T164500Z
-DTEND:20261212T180000Z
-DTSTAMP:20261205T162723Z
-UID:ben-basketball:9075677-376129281@kids-calendar-sync
-SEQUENCE:2
-CATEGORIES:Ben,Basketball,game
-DESCRIPTION:Arrive 10:45 AM · Starts 11:00 AM\nWhere: Stilwell Elem (Stil
- well Elementary School)\nMap: https://maps.apple.com/?q=6410%20W%20199th%2
- 0St%2C%20Stilwell%2C%20KS%2066085\nTeam: WSE · Uniform: Black\nCalendar: 
- Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation: Stilwell 
- Elementary School\n  \n Uniform: Black (Arrival Time: 10:45 AM (Central Ti
- me (US & Canada))) 
-LAST-MODIFIED:20261205T162723Z
-LOCATION:6410 W 199th St\, Stilwell\, KS 66085
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Ben's Whitecaps Soccer Game vs PM Little Llamas · Merriam Fie
  ld 6
 DTSTART:20261213T214500Z
@@ -654,6 +637,23 @@ SEQUENCE:0
 CATEGORIES:Both,School,no_school
 DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20261203T123721Z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's WSE Basketball Game vs Byrd · Stilwell Elem
+DTSTART:20261212T164500Z
+DTEND:20261212T180000Z
+DTSTAMP:20261205T162723Z
+UID:ben-basketball:9075677-376129281@kids-calendar-sync
+SEQUENCE:2
+CATEGORIES:Ben,Basketball,game
+DESCRIPTION:Arrive 10:45 AM · Starts 11:00 AM\nWhere: Stilwell Elem (Stil
+ well Elementary School)\nMap: https://maps.apple.com/?q=6410%20W%20199th%2
+ 0St%2C%20Stilwell%2C%20KS%2066085\nTeam: WSE · Uniform: Black\nCalendar: 
+ Ben's Basketball\n\n— Original notes (teamsnap) —\nLocation: Stilwell 
+ Elementary School\n  \n Uniform: Black (Arrival Time: 10:45 AM (Central Ti
+ me (US & Canada))) 
+LAST-MODIFIED:20261205T162723Z
+LOCATION:6410 W 199th St\, Stilwell\, KS 66085
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Ben's WSE Basketball Practice · Timber Creek Elem
