@@ -25,17 +25,17 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Ben's IMPACT Basketball Practice · OP Elem
 DTSTART:20261216T000000Z
-DTEND:20261216T020000Z
-DTSTAMP:20261205T162723Z
+DTEND:20261216T013000Z
+DTSTAMP:20261215T074002Z
 UID:ben-basketball-impact:10828989-375199485@kids-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Ben,Basketball,practice
 DESCRIPTION:Starts 6:00 PM\nWhere: OP Elem (Overland Park Elementary Schoo
  l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
  Park%2C%20KS%2066204\nTeam: IMPACT\nCalendar: Ben's Basketball\n\n— Orig
  inal notes (teamsnap) —\nLocation: Overland Park Elementary School\n   (
  Arrival Time:  6:00 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261205T162723Z
+LAST-MODIFIED:20261215T074002Z
 LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
 END:VEVENT
 BEGIN:VEVENT
@@ -172,6 +172,22 @@ DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20260927T222647Z
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Practice · OP Elem
+DTSTART:20270106T000000Z
+DTEND:20270106T013000Z
+DTSTAMP:20261215T074002Z
+UID:ben-basketball-impact:10828989-377443237@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:00 PM\nWhere: OP Elem (Overland Park Elementary Schoo
+ l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
+ Park%2C%20KS%2066204\nTeam: IMPACT\nCalendar: Ben's Basketball\n\n— Orig
+ inal notes (teamsnap) —\nLocation: Overland Park Elementary School\n   (
+ Arrival Time:  6:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261215T074002Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏀 Ben's WSE Basketball Practice · Sunrise Point Elem
 DTSTART:20270108T010500Z
 DTEND:20270108T020500Z
@@ -186,6 +202,22 @@ DESCRIPTION:Starts 7:05 PM\nWhere: Sunrise Point Elem (Sunrise Point Eleme
  e:  7:05 PM (Central Time (US & Canada))) 
 LAST-MODIFIED:20261205T162723Z
 LOCATION:15800 Roe Ave\, Overland Park\, KS 66224
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Practice · OP Elem
+DTSTART:20270113T000000Z
+DTEND:20270113T013000Z
+DTSTAMP:20261215T074002Z
+UID:ben-basketball-impact:10828989-377443260@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:00 PM\nWhere: OP Elem (Overland Park Elementary Schoo
+ l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
+ Park%2C%20KS%2066204\nTeam: IMPACT\nCalendar: Ben's Basketball\n\n— Orig
+ inal notes (teamsnap) —\nLocation: Overland Park Elementary School\n   (
+ Arrival Time:  6:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261215T074002Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Ben's WSE Basketball Practice · Sunrise Point Elem
@@ -231,6 +263,39 @@ LAST-MODIFIED:20261205T162723Z
 LOCATION:15800 Roe Ave\, Overland Park\, KS 66224
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Practice · Hocker Grove Middle Schoo
+ l
+DTSTART:20270123T001500Z
+DTEND:20270123T014500Z
+DTSTAMP:20261215T074002Z
+UID:ben-basketball-impact:10828989-377443283@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:15 PM\nWhere: Hocker Grove Middle School\nMap: https:
+ //maps.apple.com/?q=10400%20Johnson%20Dr%2C%20Shawnee%2C%20KS%2066203\nTea
+ m: IMPACT\nCalendar: Ben's Basketball\n\n— Original notes (teamsnap) —
+ \nLocation: Hocker Grove Middle School\n   (Arrival Time:  6:15 PM (Centra
+ l Time (US & Canada))) 
+LAST-MODIFIED:20261215T074002Z
+LOCATION:10400 Johnson Dr\, Shawnee\, KS 66203
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Practice · OP Elem
+DTSTART:20270127T000000Z
+DTEND:20270127T013000Z
+DTSTAMP:20261215T074002Z
+UID:ben-basketball-impact:10828989-377443301@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:00 PM\nWhere: OP Elem (Overland Park Elementary Schoo
+ l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
+ Park%2C%20KS%2066204\nTeam: IMPACT\nCalendar: Ben's Basketball\n\n— Orig
+ inal notes (teamsnap) —\nLocation: Overland Park Elementary School\n   (
+ Arrival Time:  6:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261215T074002Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏀 Ben's WSE Basketball Practice · Sunrise Point Elem
 DTSTART:20270129T010500Z
 DTEND:20270129T020500Z
@@ -258,6 +323,22 @@ DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20260927T222647Z
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Practice · OP Elem
+DTSTART:20270203T000000Z
+DTEND:20270203T013000Z
+DTSTAMP:20261215T074002Z
+UID:ben-basketball-impact:10828989-377443307@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:00 PM\nWhere: OP Elem (Overland Park Elementary Schoo
+ l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
+ Park%2C%20KS%2066204\nTeam: IMPACT\nCalendar: Ben's Basketball\n\n— Orig
+ inal notes (teamsnap) —\nLocation: Overland Park Elementary School\n   (
+ Arrival Time:  6:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261215T074002Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏀 Ben's WSE Basketball Practice · Sunrise Point Elem
 DTSTART:20270205T010500Z
 DTEND:20270205T020500Z
@@ -283,6 +364,22 @@ SEQUENCE:0
 CATEGORIES:Both,School,school
 DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20260927T222647Z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Practice · OP Elem
+DTSTART:20270210T000000Z
+DTEND:20270210T013000Z
+DTSTAMP:20261215T074002Z
+UID:ben-basketball-impact:10828989-377443325@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:00 PM\nWhere: OP Elem (Overland Park Elementary Schoo
+ l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
+ Park%2C%20KS%2066204\nTeam: IMPACT\nCalendar: Ben's Basketball\n\n— Orig
+ inal notes (teamsnap) —\nLocation: Overland Park Elementary School\n   (
+ Arrival Time:  6:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261215T074002Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏫 No School (Andrew & Ben)
@@ -332,6 +429,39 @@ DESCRIPTION:Starts 7:05 PM\nWhere: Sunrise Point Elem (Sunrise Point Eleme
  e:  7:05 PM (Central Time (US & Canada))) 
 LAST-MODIFIED:20261205T162723Z
 LOCATION:15800 Roe Ave\, Overland Park\, KS 66224
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Practice · Hocker Grove Middle Schoo
+ l
+DTSTART:20270220T001500Z
+DTEND:20270220T014500Z
+DTSTAMP:20261215T074002Z
+UID:ben-basketball-impact:10828989-377443341@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:15 PM\nWhere: Hocker Grove Middle School\nMap: https:
+ //maps.apple.com/?q=10400%20Johnson%20Dr%2C%20Shawnee%2C%20KS%2066203\nTea
+ m: IMPACT\nCalendar: Ben's Basketball\n\n— Original notes (teamsnap) —
+ \nLocation: Hocker Grove Middle School\n   (Arrival Time:  6:15 PM (Centra
+ l Time (US & Canada))) 
+LAST-MODIFIED:20261215T074002Z
+LOCATION:10400 Johnson Dr\, Shawnee\, KS 66203
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Ben's IMPACT Basketball Practice · OP Elem
+DTSTART:20270224T000000Z
+DTEND:20270224T013000Z
+DTSTAMP:20261215T074002Z
+UID:ben-basketball-impact:10828989-377443348@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Ben,Basketball,practice
+DESCRIPTION:Starts 6:00 PM\nWhere: OP Elem (Overland Park Elementary Schoo
+ l)\nMap: https://maps.apple.com/?q=8150%20Santa%20Fe%20Dr%2C%20Overland%20
+ Park%2C%20KS%2066204\nTeam: IMPACT\nCalendar: Ben's Basketball\n\n— Orig
+ inal notes (teamsnap) —\nLocation: Overland Park Elementary School\n   (
+ Arrival Time:  6:00 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261215T074002Z
+LOCATION:8150 Santa Fe Dr\, Overland Park\, KS 66204
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏫 No School (Andrew & Ben): Teacher Professional Collaboration
@@ -620,6 +750,18 @@ SEQUENCE:0
 CATEGORIES:Both,School,no_school
 DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20261203T123721Z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏫 Early Release HS Finals (Refer to building schedule) (Andrew 
+ & Ben)
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271217
+DTSTAMP:20261215T074002Z
+UID:bv-school:159c4f34-ab61-5a1d-9a77-8819e3411e73@kids-calendar-sync
+SEQUENCE:0
+CATEGORIES:Both,School,school
+DESCRIPTION:Calendar: Blue Valley Schools
+LAST-MODIFIED:20261215T074002Z
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Ben's Whitecaps Soccer Game vs PM Little Llamas · Merriam Fie
