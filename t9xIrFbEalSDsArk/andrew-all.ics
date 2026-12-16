@@ -52,49 +52,58 @@ DESCRIPTION:Calendar: Blue Valley Schools
 LAST-MODIFIED:20260927T222647Z
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Andrew's WSE Basketball Tournament: TBA- Pre season Blur Vall
- ey Rec Basketball Tournament · TBD
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-DTSTAMP:20261211T032739Z
-UID:andrew-basketball:9030749-377349964@kids-calendar-sync
+SUMMARY:🏀 Andrew's WSE Basketball Game vs Plummer · Pleasant Ridge MS 
+ Aux Gym
+DTSTART:20261219T003000Z
+DTEND:20261219T014500Z
+DTSTAMP:20261216T044502Z
+UID:andrew-basketball:9030749-377495645@kids-calendar-sync
 SEQUENCE:0
-CATEGORIES:Andrew,Basketball,tournament
-DESCRIPTION:Where: TBD\nMap: https://maps.apple.com/?q=TBD\nTeam: WSE\nCal
- endar: Andrew's Basketball\n\n— Original notes (teamsnap) —\nLocation:
-  TBD\n   (Arrival Time:  9:25 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261211T032739Z
-LOCATION:TBD
+CATEGORIES:Andrew,Basketball,game
+DESCRIPTION:Starts 6:30 PM\nWhere: Pleasant Ridge MS Aux Gym (Pleasant Rid
+ ge Middle School)\nMap: https://maps.apple.com/?q=9000%20W%20165th%20St%2C
+ %20Overland%20Park%2C%20KS%2066085\nTeam: WSE · Uniform: White\nCalendar:
+  Andrew's Basketball\n\n— Original notes (teamsnap) —\nLocation: Pleas
+ ant Ridge Middle School - Aux Gym\n  \n Uniform: White (Arrival Time:  6:3
+ 0 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261216T044502Z
+LOCATION:9000 W 165th St\, Overland Park\, KS 66085
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Andrew's WSE Basketball Tournament: TBA- Pre season Blur Vall
- ey Rec Basketball Tournament · TBD
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261211T032739Z
-UID:andrew-basketball:9030749-377349965@kids-calendar-sync
+SUMMARY:🏀 Andrew's WSE Basketball Game vs Merrill · Pleasant Ridge MS 
+ Main Gym
+DTSTART:20261219T213000Z
+DTEND:20261219T224500Z
+DTSTAMP:20261216T044502Z
+UID:andrew-basketball:9030749-377495702@kids-calendar-sync
 SEQUENCE:0
-CATEGORIES:Andrew,Basketball,tournament
-DESCRIPTION:Where: TBD\nMap: https://maps.apple.com/?q=TBD\nTeam: WSE\nCal
- endar: Andrew's Basketball\n\n— Original notes (teamsnap) —\nLocation:
-  TBD\n   (Arrival Time:  9:25 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261211T032739Z
-LOCATION:TBD
+CATEGORIES:Andrew,Basketball,game
+DESCRIPTION:Starts 3:30 PM\nWhere: Pleasant Ridge MS Main Gym (Pleasant Ri
+ dge Middle School)\nMap: https://maps.apple.com/?q=9000%20W%20165th%20St%2
+ C%20Overland%20Park%2C%20KS%2066085\nTeam: WSE · Uniform: White\nCalendar
+ : Andrew's Basketball\n\n— Original notes (teamsnap) —\nLocation: Plea
+ sant Ridge Middle School - Main Gym\n  \n Uniform: White (Arrival Time:  3
+ :30 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261216T044502Z
+LOCATION:9000 W 165th St\, Overland Park\, KS 66085
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Andrew's WSE Basketball Tournament: TBA- Pre season Blur Vall
- ey Rec Basketball Tournament · TBD
+SUMMARY:🏀 Andrew's WSE Basketball Game vs Placeholder · Blue Valley Ac
+ ademy Gym
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261211T032739Z
-UID:andrew-basketball:9030749-377349966@kids-calendar-sync
+DTSTAMP:20261216T044502Z
+UID:andrew-basketball:9030749-377495751@kids-calendar-sync
 SEQUENCE:0
-CATEGORIES:Andrew,Basketball,tournament
-DESCRIPTION:Where: TBD\nMap: https://maps.apple.com/?q=TBD\nTeam: WSE\nCal
- endar: Andrew's Basketball\n\n— Original notes (teamsnap) —\nLocation:
-  TBD\n   (Arrival Time:  9:25 AM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261211T032739Z
-LOCATION:TBD
+CATEGORIES:Andrew,Basketball,game
+DESCRIPTION:Where: Blue Valley Academy Gym\nMap: https://maps.apple.com/?q
+ =7500%20W%20149th%20Terr%2C%20Overland%20Park%2C%20KS%2066223\nTeam: WSE\n
+ Calendar: Andrew's Basketball\n\n— Original notes (teamsnap) —\nLocati
+ on: Blue Valley Academy Gym\n We will either play at 11am\, or 1210\n\nIf 
+ we win\, likely will be at either 1:20 or 230 -   (Arrival Time:  5:00 PM 
+ (Central Time (US & Canada))) 
+LAST-MODIFIED:20261216T044502Z
+LOCATION:7500 W 149th Terr\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏫 No School (Andrew & Ben): Winter Break

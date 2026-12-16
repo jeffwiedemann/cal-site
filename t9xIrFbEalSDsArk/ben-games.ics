@@ -8,49 +8,57 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's WSE Basketball Tournament: Blue Valley Pre season baske
- tball tournament
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-DTSTAMP:20261211T032739Z
-UID:ben-basketball:9075677-377350004@kids-calendar-sync
+SUMMARY:🏀 Ben's WSE Basketball Game vs Balough · Hilltop Learning Cent
+ er Field 1B
+DTSTART:20261219T141500Z
+DTEND:20261219T154500Z
+DTSTAMP:20261216T044502Z
+UID:ben-basketball:9075677-377495839@kids-calendar-sync
 SEQUENCE:0
-CATEGORIES:Ben,Basketball,tournament
-DESCRIPTION:Map: https://maps.apple.com/?q=TBD\nTeam: WSE\nCalendar: Ben's
-  Basketball\n\n— Original notes (teamsnap) —\n(Arrival Time:  9:30 AM 
- (Central Time (US & Canada))) 
-LAST-MODIFIED:20261211T032739Z
-LOCATION:TBD
+CATEGORIES:Ben,Basketball,game
+DESCRIPTION:Arrive 8:15 AM · Starts 8:30 AM\nWhere: Hilltop Learning Cent
+ er Field 1B\nMap: https://maps.apple.com/?q=7700%20W%20143rd%20St%2C%20Ove
+ rland%20Park%2C%20KS%2066223\nTeam: WSE · Uniform: Black\nCalendar: Ben's
+  Basketball\n\n— Original notes (teamsnap) —\nLocation: Hilltop Learni
+ ng Center - 1B\n  \n Uniform: Black (Arrival Time:  8:15 AM (Central Time 
+ (US & Canada))) 
+LAST-MODIFIED:20261216T044502Z
+LOCATION:7700 W 143rd St\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's WSE Basketball Tournament: Blue Valley Pre season baske
- tball tournament
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261211T032739Z
-UID:ben-basketball:9075677-377350005@kids-calendar-sync
+SUMMARY:🏀 Ben's WSE Basketball Game vs Shorten · Hilltop Learning Cent
+ er Field 1B
+DTSTART:20261219T181500Z
+DTEND:20261219T194500Z
+DTSTAMP:20261216T044502Z
+UID:ben-basketball:9075677-377495915@kids-calendar-sync
 SEQUENCE:0
-CATEGORIES:Ben,Basketball,tournament
-DESCRIPTION:Map: https://maps.apple.com/?q=TBD\nTeam: WSE\nCalendar: Ben's
-  Basketball\n\n— Original notes (teamsnap) —\n(Arrival Time:  9:30 AM 
- (Central Time (US & Canada))) 
-LAST-MODIFIED:20261211T032739Z
-LOCATION:TBD
+CATEGORIES:Ben,Basketball,game
+DESCRIPTION:Arrive 12:15 PM · Starts 12:30 PM\nWhere: Hilltop Learning Ce
+ nter Field 1B\nMap: https://maps.apple.com/?q=7700%20W%20143rd%20St%2C%20O
+ verland%20Park%2C%20KS%2066223\nTeam: WSE · Uniform: Green\nCalendar: Ben
+ 's Basketball\n\n— Original notes (teamsnap) —\nLocation: Hilltop Lear
+ ning Center - 1B\n  \n Uniform: Green (Arrival Time: 12:15 PM (Central Tim
+ e (US & Canada))) 
+LAST-MODIFIED:20261216T044502Z
+LOCATION:7700 W 143rd St\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Ben's WSE Basketball Tournament: Blue Valley Pre season baske
- tball tournament
+SUMMARY:🏀 Ben's WSE Basketball Game vs TBD- Blue Valley Preseason Tourn
+ ament Placeholder · Blue Valley Rec Center @ Hilltop
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261211T032739Z
-UID:ben-basketball:9075677-377350006@kids-calendar-sync
+DTSTAMP:20261216T044502Z
+UID:ben-basketball:9075677-377496330@kids-calendar-sync
 SEQUENCE:0
-CATEGORIES:Ben,Basketball,tournament
-DESCRIPTION:Map: https://maps.apple.com/?q=TBD\nTeam: WSE\nCalendar: Ben's
-  Basketball\n\n— Original notes (teamsnap) —\n(Arrival Time:  9:30 AM 
- (Central Time (US & Canada))) 
-LAST-MODIFIED:20261211T032739Z
-LOCATION:TBD
+CATEGORIES:Ben,Basketball,game
+DESCRIPTION:Where: Blue Valley Rec Center @ Hilltop\nMap: https://maps.app
+ le.com/?q=7720%20W%20143rd%20St%2C%20Overland%20Park%2C%20KS%2066223\nTeam
+ : WSE\nCalendar: Ben's Basketball\n\n— Original notes (teamsnap) —\nLo
+ cation: Blue Valley Rec Center @ Hilltop\n   (Arrival Time: 11:10 PM (Cent
+ ral Time (US & Canada))) 
+LAST-MODIFIED:20261216T044502Z
+LOCATION:7720 W 143rd St\, Overland Park\, KS 66223
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Ben's Whitecaps Soccer Game vs KCL Crew · Merriam Field 5
