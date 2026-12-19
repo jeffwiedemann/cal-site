@@ -8,24 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🏀 Andrew's WSE Basketball Game vs Plummer · Pleasant Ridge MS 
- Aux Gym
-DTSTART:20261219T003000Z
-DTEND:20261219T014500Z
-DTSTAMP:20261216T044502Z
-UID:andrew-basketball:9030749-377495645@kids-calendar-sync
-SEQUENCE:0
-CATEGORIES:Andrew,Basketball,game
-DESCRIPTION:Starts 6:30 PM\nWhere: Pleasant Ridge MS Aux Gym (Pleasant Rid
- ge Middle School)\nMap: https://maps.apple.com/?q=9000%20W%20165th%20St%2C
- %20Overland%20Park%2C%20KS%2066085\nTeam: WSE · Uniform: White\nCalendar:
-  Andrew's Basketball\n\n— Original notes (teamsnap) —\nLocation: Pleas
- ant Ridge Middle School - Aux Gym\n  \n Uniform: White (Arrival Time:  6:3
- 0 PM (Central Time (US & Canada))) 
-LAST-MODIFIED:20261216T044502Z
-LOCATION:9000 W 165th St\, Overland Park\, KS 66085
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏀 Andrew's WSE Basketball Game vs Merrill · Pleasant Ridge MS 
  Main Gym
 DTSTART:20261219T213000Z
@@ -134,6 +116,24 @@ DESCRIPTION:Arrive 5:30 PM · Starts 6:00 PM\nWhere: New Century FieldHous
  niform: White/Blue/White\nNew Century FieldHouse Turf Field
 LAST-MODIFIED:20261205T162723Z
 LOCATION:551 New Century Pkwy\, New Century\, KS 66031
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Andrew's WSE Basketball Game vs Plummer · Pleasant Ridge MS 
+ Aux Gym
+DTSTART:20261219T001000Z
+DTEND:20261219T014500Z
+DTSTAMP:20261219T152822Z
+UID:andrew-basketball:9030749-377495645@kids-calendar-sync
+SEQUENCE:1
+CATEGORIES:Andrew,Basketball,game
+DESCRIPTION:Arrive 6:10 PM · Starts 6:30 PM\nWhere: Pleasant Ridge MS Aux
+  Gym (Pleasant Ridge Middle School)\nMap: https://maps.apple.com/?q=9000%2
+ 0W%20165th%20St%2C%20Overland%20Park%2C%20KS%2066085\nTeam: WSE · Uniform
+ : White\nCalendar: Andrew's Basketball\n\n— Original notes (teamsnap) 
+ —\nLocation: Pleasant Ridge Middle School - Aux Gym\n  \n Uniform: White
+  (Arrival Time:  6:10 PM (Central Time (US & Canada))) 
+LAST-MODIFIED:20261219T152822Z
+LOCATION:9000 W 165th St\, Overland Park\, KS 66085
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Andrew's Surf Soccer Game vs KC SURF PRE ECNL U12B BLUE · Blu
